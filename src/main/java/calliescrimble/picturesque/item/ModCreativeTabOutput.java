@@ -317,8 +317,7 @@ public interface ModCreativeTabOutput {
     private static void addNatural(FabricCreativeModeTabOutput output) {
 
         output.insertAfter(Blocks.MOSS_CARPET,
-                ModBlocks.MOSS_SPROUTS,
-                ModBlocks.TUNDRA_MOSS);
+                ModBlocks.MOSS_SPROUTS);
 
         output.insertAfter(Blocks.PALE_HANGING_MOSS,
                 ModBlocks.OAK_LEAF_PILE,

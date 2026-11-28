@@ -249,7 +249,6 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
 
         add(ModBlocks.IVY, createShearsOnlyDrop(ModBlocks.IVY));
         add(ModBlocks.MOSS_SPROUTS, createShearsOnlyDrop(ModBlocks.MOSS_SPROUTS));
-        dropSelf(ModBlocks.TUNDRA_MOSS);
 
         dropSelf(ModBlocks.CALCITE_STAIRS);
         dropSelf(ModBlocks.SMOOTH_BASALT_STAIRS);

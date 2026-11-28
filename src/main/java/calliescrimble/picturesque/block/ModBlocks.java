@@ -1618,13 +1618,6 @@ public class ModBlocks {
                     .offsetType(BlockBehaviour.OffsetType.XZ)
                     .pushReaction(PushReaction.POPPED)));
 
-    public static final Block TUNDRA_MOSS = registerBlock("tundra_moss",
-            properties -> new Block(properties
-                    .mapColor(MapColor.CRIMSON_NYLIUM)
-                    .strength(0.1f, 0.1f)
-                    .sound(SoundType.MOSS)
-                    .pushReaction(PushReaction.POPPED)));
-
     public static final Block AMETHYST_STAIRS = registerBlock("amethyst_stairs",
             properties -> new StairBlock(Blocks.AMETHYST_BLOCK.defaultBlockState(), properties
                     .mapColor(MapColor.COLOR_PURPLE)

@@ -158,8 +158,6 @@ public class ModModelProvider extends FabricModelProvider {
         amethystPool.slab(ModBlocks.AMETHYST_SLAB);
         amethystPool.wall(ModBlocks.AMETHYST_WALL);
 
-        blockStateModelGenerator.createTrivialCube(ModBlocks.TUNDRA_MOSS);
-
         BlockModelGenerators.BlockFamilyProvider terracottaBrickPool =
                 blockStateModelGenerator.family(ModBlocks.TERRACOTTA_BRICKS);
         terracottaBrickPool.stairs(ModBlocks.TERRACOTTA_BRICK_STAIRS);

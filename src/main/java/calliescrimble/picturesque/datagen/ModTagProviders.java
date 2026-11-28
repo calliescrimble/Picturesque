@@ -400,9 +400,6 @@ public class ModTagProviders {
                     .add(ModBlocks.getRK(ModBlocks.ASPEN_LEAVES))
                     .add(ModBlocks.getRK(ModBlocks.WHITE_CHERRY_LEAVES));
 
-            tag(BlockTags.MOSS_BLOCKS)
-                    .add(ModBlocks.getRK(ModBlocks.TUNDRA_MOSS));
-
             tag(BlockTags.SHEARS_EXTREME_BREAKING_SPEED)
                     .add(ModBlocks.getRK(ModBlocks.MOSS_SPROUTS))
                     .add(ModBlocks.getRK(ModBlocks.OAK_LEAF_PILE))
