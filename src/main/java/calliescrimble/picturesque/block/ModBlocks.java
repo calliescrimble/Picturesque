@@ -10,35 +10,13 @@ import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.data.worldgen.features.CaveFeatures;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.ButtonBlock;
-import net.minecraft.world.level.block.CarpetBlock;
-import net.minecraft.world.level.block.CeilingHangingSignBlock;
-import net.minecraft.world.level.block.DoorBlock;
-import net.minecraft.world.level.block.FenceBlock;
-import net.minecraft.world.level.block.FenceGateBlock;
-import net.minecraft.world.level.block.FlowerBlock;
-import net.minecraft.world.level.block.FlowerPotBlock;
-import net.minecraft.world.level.block.LanternBlock;
-import net.minecraft.world.level.block.PressurePlateBlock;
-import net.minecraft.world.level.block.RotatedPillarBlock;
-import net.minecraft.world.level.block.SaplingBlock;
-import net.minecraft.world.level.block.ShelfBlock;
-import net.minecraft.world.level.block.SlabBlock;
-import net.minecraft.world.level.block.SoundType;
-import net.minecraft.world.level.block.StairBlock;
-import net.minecraft.world.level.block.StandingSignBlock;
-import net.minecraft.world.level.block.TrapDoorBlock;
-import net.minecraft.world.level.block.UntintedParticleLeavesBlock;
-import net.minecraft.world.level.block.WallBlock;
-import net.minecraft.world.level.block.WallHangingSignBlock;
-import net.minecraft.world.level.block.WallSignBlock;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.entity.BlockEntityTypes;
 import net.minecraft.world.level.block.sounds.AmbientLeavesBlockSoundPlayer;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -715,385 +693,879 @@ public class ModBlocks {
                     .strength(1.5f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block WHITE_BRICKS = registerBlock("white_bricks",
+
+    public static final Block STONE_WALL = registerBlock("stone_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.STONE)
+                    .strength(1.5f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block SMOOTH_SANDSTONE_WALL = registerBlock("smooth_sandstone_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block SMOOTH_RED_SANDSTONE_WALL = registerBlock("smooth_red_sandstone_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block SMOOTH_QUARTZ_WALL = registerBlock("smooth_quartz_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.QUARTZ)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block QUARTZ_BRICK_STAIRS = registerBlock("quartz_brick_stairs",
+            properties -> new StairBlock(Blocks.QUARTZ_BRICKS.defaultBlockState(), properties
+                    .mapColor(MapColor.QUARTZ)
+                    .strength(0.8f, 0.8f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block QUARTZ_BRICK_SLAB = registerBlock("quartz_brick_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.QUARTZ)
+                    .strength(1.5f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block QUARTZ_BRICK_WALL = registerBlock("quartz_brick_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.QUARTZ)
+                    .strength(1.5f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block PACKED_MUD_STAIRS = registerBlock("packed_mud_stairs",
+            properties -> new StairBlock(Blocks.PACKED_MUD.defaultBlockState(), properties
+                    .mapColor(MapColor.DIRT)
+                    .strength(1f, 3f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.PACKED_MUD)));
+    public static final Block PACKED_MUD_SLAB = registerBlock("packed_mud_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.DIRT)
+                    .strength(1f, 3f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.PACKED_MUD)));
+    public static final Block PACKED_MUD_WALL = registerBlock("packed_mud_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.DIRT)
+                    .strength(1f, 3f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.PACKED_MUD)));
+
+    public static final Block TERRACOTTA_BRICKS = registerBlock("terracotta_bricks",
+            properties -> new Block(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block WHITE_TERRACOTTA_BRICKS = registerBlock("white_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_WHITE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIGHT_GRAY_BRICKS = registerBlock("light_gray_bricks",
+    public static final Block LIGHT_GRAY_TERRACOTTA_BRICKS = registerBlock("light_gray_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block GRAY_BRICKS = registerBlock("gray_bricks",
+    public static final Block GRAY_TERRACOTTA_BRICKS = registerBlock("gray_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_GRAY)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BLACK_BRICKS = registerBlock("black_bricks",
+    public static final Block BLACK_TERRACOTTA_BRICKS = registerBlock("black_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_BLACK)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BROWN_BRICKS = registerBlock("brown_bricks",
+    public static final Block BROWN_TERRACOTTA_BRICKS = registerBlock("brown_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_BROWN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block RED_BRICKS = registerBlock("red_bricks",
+    public static final Block RED_TERRACOTTA_BRICKS = registerBlock("red_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_RED)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block ORANGE_BRICKS = registerBlock("orange_bricks",
+    public static final Block ORANGE_TERRACOTTA_BRICKS = registerBlock("orange_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_ORANGE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block YELLOW_BRICKS = registerBlock("yellow_bricks",
+    public static final Block YELLOW_TERRACOTTA_BRICKS = registerBlock("yellow_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_YELLOW)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIME_BRICKS = registerBlock("lime_bricks",
+    public static final Block LIME_TERRACOTTA_BRICKS = registerBlock("lime_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_GREEN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block GREEN_BRICKS = registerBlock("green_bricks",
+    public static final Block GREEN_TERRACOTTA_BRICKS = registerBlock("green_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_GREEN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block CYAN_BRICKS = registerBlock("cyan_bricks",
+    public static final Block CYAN_TERRACOTTA_BRICKS = registerBlock("cyan_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_CYAN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIGHT_BLUE_BRICKS = registerBlock("light_blue_bricks",
+    public static final Block LIGHT_BLUE_TERRACOTTA_BRICKS = registerBlock("light_blue_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_BLUE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BLUE_BRICKS = registerBlock("blue_bricks",
+    public static final Block BLUE_TERRACOTTA_BRICKS = registerBlock("blue_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_BLUE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block PURPLE_BRICKS = registerBlock("purple_bricks",
+    public static final Block PURPLE_TERRACOTTA_BRICKS = registerBlock("purple_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_PURPLE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block MAGENTA_BRICKS = registerBlock("magenta_bricks",
+    public static final Block MAGENTA_TERRACOTTA_BRICKS = registerBlock("magenta_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_MAGENTA)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block PINK_BRICKS = registerBlock("pink_bricks",
+    public static final Block PINK_TERRACOTTA_BRICKS = registerBlock("pink_terracotta_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_PINK)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block WHITE_BRICK_STAIRS = registerBlock("white_brick_stairs",
-            properties -> new StairBlock(ModBlocks.WHITE_BRICKS.defaultBlockState(), properties
+    public static final Block TERRACOTTA_BRICK_STAIRS = registerBlock("terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.TERRACOTTA_BRICKS.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block TERRACOTTA_BRICK_SLAB = registerBlock("terracotta_brick_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block TERRACOTTA_BRICK_WALL = registerBlock("terracotta_brick_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block WHITE_TERRACOTTA_BRICK_STAIRS = registerBlock("white_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.WHITE_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_WHITE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block WHITE_BRICK_SLAB = registerBlock("white_brick_slab",
+    public static final Block WHITE_TERRACOTTA_BRICK_SLAB = registerBlock("white_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_WHITE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block WHITE_BRICK_WALL = registerBlock("white_brick_wall",
+    public static final Block WHITE_TERRACOTTA_BRICK_WALL = registerBlock("white_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_WHITE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIGHT_GRAY_BRICK_STAIRS = registerBlock("light_gray_brick_stairs",
-            properties -> new StairBlock(ModBlocks.LIGHT_GRAY_BRICKS.defaultBlockState(), properties
+    public static final Block LIGHT_GRAY_TERRACOTTA_BRICK_STAIRS = registerBlock("light_gray_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIGHT_GRAY_BRICK_SLAB = registerBlock("light_gray_brick_slab",
+    public static final Block LIGHT_GRAY_TERRACOTTA_BRICK_SLAB = registerBlock("light_gray_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIGHT_GRAY_BRICK_WALL = registerBlock("light_gray_brick_wall",
+    public static final Block LIGHT_GRAY_TERRACOTTA_BRICK_WALL = registerBlock("light_gray_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block GRAY_BRICK_STAIRS = registerBlock("gray_brick_stairs",
-            properties -> new StairBlock(ModBlocks.GRAY_BRICKS.defaultBlockState(), properties
+    public static final Block GRAY_TERRACOTTA_BRICK_STAIRS = registerBlock("gray_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.GRAY_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_GRAY)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block GRAY_BRICK_SLAB = registerBlock("gray_brick_slab",
+    public static final Block GRAY_TERRACOTTA_BRICK_SLAB = registerBlock("gray_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_GRAY)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block GRAY_BRICK_WALL = registerBlock("gray_brick_wall",
+    public static final Block GRAY_TERRACOTTA_BRICK_WALL = registerBlock("gray_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_GRAY)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BLACK_BRICK_STAIRS = registerBlock("black_brick_stairs",
-            properties -> new StairBlock(ModBlocks.BLACK_BRICKS.defaultBlockState(), properties
+    public static final Block BLACK_TERRACOTTA_BRICK_STAIRS = registerBlock("black_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.BLACK_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_BLACK)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BLACK_BRICK_SLAB = registerBlock("black_brick_slab",
+    public static final Block BLACK_TERRACOTTA_BRICK_SLAB = registerBlock("black_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_BLACK)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BLACK_BRICK_WALL = registerBlock("black_brick_wall",
+    public static final Block BLACK_TERRACOTTA_BRICK_WALL = registerBlock("black_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_BLACK)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BROWN_BRICK_STAIRS = registerBlock("brown_brick_stairs",
-            properties -> new StairBlock(ModBlocks.BROWN_BRICKS.defaultBlockState(), properties
+    public static final Block BROWN_TERRACOTTA_BRICK_STAIRS = registerBlock("brown_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.BROWN_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_BROWN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BROWN_BRICK_SLAB = registerBlock("brown_brick_slab",
+    public static final Block BROWN_TERRACOTTA_BRICK_SLAB = registerBlock("brown_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_BROWN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BROWN_BRICK_WALL = registerBlock("brown_brick_wall",
+    public static final Block BROWN_TERRACOTTA_BRICK_WALL = registerBlock("brown_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_BROWN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block RED_BRICK_STAIRS = registerBlock("red_brick_stairs",
-            properties -> new StairBlock(ModBlocks.RED_BRICKS.defaultBlockState(), properties
+    public static final Block RED_TERRACOTTA_BRICK_STAIRS = registerBlock("red_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.RED_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_RED)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block RED_BRICK_SLAB = registerBlock("red_brick_slab",
+    public static final Block RED_TERRACOTTA_BRICK_SLAB = registerBlock("red_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_RED)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block RED_BRICK_WALL = registerBlock("red_brick_wall",
+    public static final Block RED_TERRACOTTA_BRICK_WALL = registerBlock("red_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_RED)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block ORANGE_BRICK_STAIRS = registerBlock("orange_brick_stairs",
-            properties -> new StairBlock(ModBlocks.ORANGE_BRICKS.defaultBlockState(), properties
+    public static final Block ORANGE_TERRACOTTA_BRICK_STAIRS = registerBlock("orange_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.ORANGE_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_ORANGE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block ORANGE_BRICK_SLAB = registerBlock("orange_brick_slab",
+    public static final Block ORANGE_TERRACOTTA_BRICK_SLAB = registerBlock("orange_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_ORANGE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block ORANGE_BRICK_WALL = registerBlock("orange_brick_wall",
+    public static final Block ORANGE_TERRACOTTA_BRICK_WALL = registerBlock("orange_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_ORANGE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block YELLOW_BRICK_STAIRS = registerBlock("yellow_brick_stairs",
-            properties -> new StairBlock(ModBlocks.YELLOW_BRICKS.defaultBlockState(), properties
+    public static final Block YELLOW_TERRACOTTA_BRICK_STAIRS = registerBlock("yellow_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.YELLOW_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_YELLOW)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block YELLOW_BRICK_SLAB = registerBlock("yellow_brick_slab",
+    public static final Block YELLOW_TERRACOTTA_BRICK_SLAB = registerBlock("yellow_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_YELLOW)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block YELLOW_BRICK_WALL = registerBlock("yellow_brick_wall",
+    public static final Block YELLOW_TERRACOTTA_BRICK_WALL = registerBlock("yellow_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_YELLOW)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIME_BRICK_STAIRS = registerBlock("lime_brick_stairs",
-            properties -> new StairBlock(ModBlocks.LIME_BRICKS.defaultBlockState(), properties
+    public static final Block LIME_TERRACOTTA_BRICK_STAIRS = registerBlock("lime_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.LIME_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_GREEN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIME_BRICK_SLAB = registerBlock("lime_brick_slab",
+    public static final Block LIME_TERRACOTTA_BRICK_SLAB = registerBlock("lime_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_GREEN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIME_BRICK_WALL = registerBlock("lime_brick_wall",
+    public static final Block LIME_TERRACOTTA_BRICK_WALL = registerBlock("lime_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_GREEN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block GREEN_BRICK_STAIRS = registerBlock("green_brick_stairs",
-            properties -> new StairBlock(ModBlocks.GREEN_BRICKS.defaultBlockState(), properties
+    public static final Block GREEN_TERRACOTTA_BRICK_STAIRS = registerBlock("green_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.GREEN_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_GREEN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block GREEN_BRICK_SLAB = registerBlock("green_brick_slab",
+    public static final Block GREEN_TERRACOTTA_BRICK_SLAB = registerBlock("green_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_GREEN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block GREEN_BRICK_WALL = registerBlock("green_brick_wall",
+    public static final Block GREEN_TERRACOTTA_BRICK_WALL = registerBlock("green_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_GREEN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block CYAN_BRICK_STAIRS = registerBlock("cyan_brick_stairs",
-            properties -> new StairBlock(ModBlocks.CYAN_BRICKS.defaultBlockState(), properties
+    public static final Block CYAN_TERRACOTTA_BRICK_STAIRS = registerBlock("cyan_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.CYAN_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_CYAN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block CYAN_BRICK_SLAB = registerBlock("cyan_brick_slab",
+    public static final Block CYAN_TERRACOTTA_BRICK_SLAB = registerBlock("cyan_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_CYAN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block CYAN_BRICK_WALL = registerBlock("cyan_brick_wall",
+    public static final Block CYAN_TERRACOTTA_BRICK_WALL = registerBlock("cyan_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_CYAN)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIGHT_BLUE_BRICK_STAIRS = registerBlock("light_blue_brick_stairs",
-            properties -> new StairBlock(ModBlocks.LIGHT_BLUE_BRICKS.defaultBlockState(), properties
+    public static final Block LIGHT_BLUE_TERRACOTTA_BRICK_STAIRS = registerBlock("light_blue_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_BLUE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIGHT_BLUE_BRICK_SLAB = registerBlock("light_blue_brick_slab",
+    public static final Block LIGHT_BLUE_TERRACOTTA_BRICK_SLAB = registerBlock("light_blue_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_BLUE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block LIGHT_BLUE_BRICK_WALL = registerBlock("light_blue_brick_wall",
+    public static final Block LIGHT_BLUE_TERRACOTTA_BRICK_WALL = registerBlock("light_blue_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_LIGHT_BLUE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BLUE_BRICK_STAIRS = registerBlock("blue_brick_stairs",
-            properties -> new StairBlock(ModBlocks.BLUE_BRICKS.defaultBlockState(), properties
+    public static final Block BLUE_TERRACOTTA_BRICK_STAIRS = registerBlock("blue_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.BLUE_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_BLUE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BLUE_BRICK_SLAB = registerBlock("blue_brick_slab",
+    public static final Block BLUE_TERRACOTTA_BRICK_SLAB = registerBlock("blue_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_BLUE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block BLUE_BRICK_WALL = registerBlock("blue_brick_wall",
+    public static final Block BLUE_TERRACOTTA_BRICK_WALL = registerBlock("blue_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_BLUE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block PURPLE_BRICK_STAIRS = registerBlock("purple_brick_stairs",
-            properties -> new StairBlock(ModBlocks.PURPLE_BRICKS.defaultBlockState(), properties
+    public static final Block PURPLE_TERRACOTTA_BRICK_STAIRS = registerBlock("purple_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.PURPLE_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_PURPLE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block PURPLE_BRICK_SLAB = registerBlock("purple_brick_slab",
+    public static final Block PURPLE_TERRACOTTA_BRICK_SLAB = registerBlock("purple_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_PURPLE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block PURPLE_BRICK_WALL = registerBlock("purple_brick_wall",
+    public static final Block PURPLE_TERRACOTTA_BRICK_WALL = registerBlock("purple_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_PURPLE)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block MAGENTA_BRICK_STAIRS = registerBlock("magenta_brick_stairs",
-            properties -> new StairBlock(ModBlocks.MAGENTA_BRICKS.defaultBlockState(), properties
+    public static final Block MAGENTA_TERRACOTTA_BRICK_STAIRS = registerBlock("magenta_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.MAGENTA_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_MAGENTA)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block MAGENTA_BRICK_SLAB = registerBlock("magenta_brick_slab",
+    public static final Block MAGENTA_TERRACOTTA_BRICK_SLAB = registerBlock("magenta_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_MAGENTA)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block MAGENTA_BRICK_WALL = registerBlock("magenta_brick_wall",
+    public static final Block MAGENTA_TERRACOTTA_BRICK_WALL = registerBlock("magenta_terracotta_brick_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_MAGENTA)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block PINK_BRICK_STAIRS = registerBlock("pink_brick_stairs",
-            properties -> new StairBlock(ModBlocks.PINK_BRICKS.defaultBlockState(), properties
+    public static final Block PINK_TERRACOTTA_BRICK_STAIRS = registerBlock("pink_terracotta_brick_stairs",
+            properties -> new StairBlock(ModBlocks.PINK_TERRACOTTA_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.TERRACOTTA_PINK)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block PINK_BRICK_SLAB = registerBlock("pink_brick_slab",
+    public static final Block PINK_TERRACOTTA_BRICK_SLAB = registerBlock("pink_terracotta_brick_slab",
             properties -> new SlabBlock(properties
                     .mapColor(MapColor.TERRACOTTA_PINK)
                     .strength(2f, 6f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
-    public static final Block PINK_BRICK_WALL = registerBlock("pink_brick_wall",
+    public static final Block PINK_TERRACOTTA_BRICK_WALL = registerBlock("pink_terracotta_brick_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_PINK)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block TERRACOTTA_TILES = registerBlock("terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block WHITE_TERRACOTTA_TILES = registerBlock("white_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_WHITE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIGHT_GRAY_TERRACOTTA_TILES = registerBlock("light_gray_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block GRAY_TERRACOTTA_TILES = registerBlock("gray_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_GRAY)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BLACK_TERRACOTTA_TILES = registerBlock("black_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_BLACK)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BROWN_TERRACOTTA_TILES = registerBlock("brown_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block RED_TERRACOTTA_TILES = registerBlock("red_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_RED)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block ORANGE_TERRACOTTA_TILES = registerBlock("orange_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block YELLOW_TERRACOTTA_TILES = registerBlock("yellow_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_YELLOW)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIME_TERRACOTTA_TILES = registerBlock("lime_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GREEN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block GREEN_TERRACOTTA_TILES = registerBlock("green_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_GREEN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block CYAN_TERRACOTTA_TILES = registerBlock("cyan_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_CYAN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIGHT_BLUE_TERRACOTTA_TILES = registerBlock("light_blue_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_BLUE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BLUE_TERRACOTTA_TILES = registerBlock("blue_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_BLUE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block PURPLE_TERRACOTTA_TILES = registerBlock("purple_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_PURPLE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block MAGENTA_TERRACOTTA_TILES = registerBlock("magenta_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_MAGENTA)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block PINK_TERRACOTTA_TILES = registerBlock("pink_terracotta_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_PINK)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block TERRACOTTA_TILE_STAIRS = registerBlock("terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block TERRACOTTA_TILE_SLAB = registerBlock("terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block TERRACOTTA_TILE_WALL = registerBlock("terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block WHITE_TERRACOTTA_TILE_STAIRS = registerBlock("white_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.WHITE_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_WHITE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block WHITE_TERRACOTTA_TILE_SLAB = registerBlock("white_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_WHITE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block WHITE_TERRACOTTA_TILE_WALL = registerBlock("white_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_WHITE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIGHT_GRAY_TERRACOTTA_TILE_STAIRS = registerBlock("light_gray_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIGHT_GRAY_TERRACOTTA_TILE_SLAB = registerBlock("light_gray_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIGHT_GRAY_TERRACOTTA_TILE_WALL = registerBlock("light_gray_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block GRAY_TERRACOTTA_TILE_STAIRS = registerBlock("gray_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.GRAY_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_GRAY)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block GRAY_TERRACOTTA_TILE_SLAB = registerBlock("gray_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_GRAY)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block GRAY_TERRACOTTA_TILE_WALL = registerBlock("gray_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_GRAY)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BLACK_TERRACOTTA_TILE_STAIRS = registerBlock("black_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.BLACK_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_BLACK)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BLACK_TERRACOTTA_TILE_SLAB = registerBlock("black_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BLACK)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BLACK_TERRACOTTA_TILE_WALL = registerBlock("black_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BLACK)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BROWN_TERRACOTTA_TILE_STAIRS = registerBlock("brown_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.BROWN_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BROWN_TERRACOTTA_TILE_SLAB = registerBlock("brown_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BROWN_TERRACOTTA_TILE_WALL = registerBlock("brown_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block RED_TERRACOTTA_TILE_STAIRS = registerBlock("red_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.RED_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_RED)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block RED_TERRACOTTA_TILE_SLAB = registerBlock("red_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_RED)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block RED_TERRACOTTA_TILE_WALL = registerBlock("red_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_RED)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block ORANGE_TERRACOTTA_TILE_STAIRS = registerBlock("orange_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.ORANGE_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block ORANGE_TERRACOTTA_TILE_SLAB = registerBlock("orange_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block ORANGE_TERRACOTTA_TILE_WALL = registerBlock("orange_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block YELLOW_TERRACOTTA_TILE_STAIRS = registerBlock("yellow_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.YELLOW_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_YELLOW)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block YELLOW_TERRACOTTA_TILE_SLAB = registerBlock("yellow_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_YELLOW)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block YELLOW_TERRACOTTA_TILE_WALL = registerBlock("yellow_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_YELLOW)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIME_TERRACOTTA_TILE_STAIRS = registerBlock("lime_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.LIME_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GREEN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIME_TERRACOTTA_TILE_SLAB = registerBlock("lime_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GREEN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIME_TERRACOTTA_TILE_WALL = registerBlock("lime_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GREEN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block GREEN_TERRACOTTA_TILE_STAIRS = registerBlock("green_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.GREEN_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_GREEN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block GREEN_TERRACOTTA_TILE_SLAB = registerBlock("green_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_GREEN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block GREEN_TERRACOTTA_TILE_WALL = registerBlock("green_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_GREEN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block CYAN_TERRACOTTA_TILE_STAIRS = registerBlock("cyan_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.CYAN_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_CYAN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block CYAN_TERRACOTTA_TILE_SLAB = registerBlock("cyan_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_CYAN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block CYAN_TERRACOTTA_TILE_WALL = registerBlock("cyan_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_CYAN)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIGHT_BLUE_TERRACOTTA_TILE_STAIRS = registerBlock("light_blue_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_BLUE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIGHT_BLUE_TERRACOTTA_TILE_SLAB = registerBlock("light_blue_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_BLUE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block LIGHT_BLUE_TERRACOTTA_TILE_WALL = registerBlock("light_blue_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_BLUE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BLUE_TERRACOTTA_TILE_STAIRS = registerBlock("blue_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.BLUE_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_BLUE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BLUE_TERRACOTTA_TILE_SLAB = registerBlock("blue_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BLUE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block BLUE_TERRACOTTA_TILE_WALL = registerBlock("blue_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BLUE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block PURPLE_TERRACOTTA_TILE_STAIRS = registerBlock("purple_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.PURPLE_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_PURPLE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block PURPLE_TERRACOTTA_TILE_SLAB = registerBlock("purple_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_PURPLE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block PURPLE_TERRACOTTA_TILE_WALL = registerBlock("purple_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_PURPLE)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block MAGENTA_TERRACOTTA_TILE_STAIRS = registerBlock("magenta_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.MAGENTA_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_MAGENTA)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block MAGENTA_TERRACOTTA_TILE_SLAB = registerBlock("magenta_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_MAGENTA)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block MAGENTA_TERRACOTTA_TILE_WALL = registerBlock("magenta_terracotta_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_MAGENTA)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block PINK_TERRACOTTA_TILE_STAIRS = registerBlock("pink_terracotta_tile_stairs",
+            properties -> new StairBlock(ModBlocks.PINK_TERRACOTTA_TILES.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_PINK)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block PINK_TERRACOTTA_TILE_SLAB = registerBlock("pink_terracotta_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_PINK)
+                    .strength(2f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE)));
+    public static final Block PINK_TERRACOTTA_TILE_WALL = registerBlock("pink_terracotta_tile_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.TERRACOTTA_PINK)
                     .strength(2f, 6f)
@@ -1115,7 +1587,7 @@ public class ModBlocks {
                    .pushReaction(PushReaction.POPPED)));
     public static final Block VIOLET_HEATHER = registerBlock("violet_heather",
             properties -> new FlowerBlock(MobEffects.SPEED, 5f, properties
-                    .mapColor(MapColor.CRIMSON_HYPHAE)
+                    .mapColor(MapColor.CRIMSON_STEM)
                     .noCollision()
                     .instabreak()
                     .sound(SoundType.GRASS)
@@ -1137,6 +1609,22 @@ public class ModBlocks {
                     .sound(SoundType.GRASS)
                     .offsetType(BlockBehaviour.OffsetType.XZ)
                     .pushReaction(PushReaction.POPPED)));
+    public static final Block MOSS_SPROUTS = registerBlock("moss_sprouts",
+            properties -> new BushBlock(properties
+                    .mapColor(MapColor.COLOR_GREEN)
+                    .noCollision()
+                    .instabreak()
+                    .sound(SoundType.GRASS)
+                    .offsetType(BlockBehaviour.OffsetType.XZ)
+                    .pushReaction(PushReaction.POPPED)));
+
+    public static final Block TUNDRA_MOSS = registerBlock("tundra_moss",
+            properties -> new Block(properties
+                    .mapColor(MapColor.CRIMSON_NYLIUM)
+                    .strength(0.1f, 0.1f)
+                    .sound(SoundType.MOSS)
+                    .pushReaction(PushReaction.POPPED)));
+
     public static final Block AMETHYST_STAIRS = registerBlock("amethyst_stairs",
             properties -> new StairBlock(Blocks.AMETHYST_BLOCK.defaultBlockState(), properties
                     .mapColor(MapColor.COLOR_PURPLE)
@@ -1158,7 +1646,7 @@ public class ModBlocks {
 
     public static final Block WHITE_CHERRY_LEAVES = registerBlock("white_cherry_leaves",
             properties -> new UntintedParticleLeavesBlock(0.1f, ModParticles.WHITE_CHERRY_PETAL, AmbientLeavesBlockSoundPlayer.noAmbientSound(), properties
-                    .mapColor(MapColor.SNOW)
+                    .mapColor(MapColor.QUARTZ)
                     .strength(0.2f)
                     .randomTicks()
                     .sound(SoundType.CHERRY_LEAVES)
@@ -1171,7 +1659,7 @@ public class ModBlocks {
                     .isRedstoneConductor(Blocks::never)));
     public static final Block WHITE_CHERRY_SAPLING = registerBlock("white_cherry_sapling",
             properties -> new SaplingBlock(ModSaplingGenerators.WHITE_CHERRY, properties
-                    .mapColor(MapColor.SNOW)
+                    .mapColor(MapColor.QUARTZ)
                     .noCollision()
                     .randomTicks()
                     .instabreak()
@@ -1272,7 +1760,7 @@ public class ModBlocks {
                     .pushReaction(PushReaction.POPPED)));
     public static final Block WHITE_CHERRY_LEAF_PILE = registerBlock("white_cherry_leaf_pile",
             properties -> new CarpetBlock(properties
-                    .mapColor(MapColor.SNOW)
+                    .mapColor(MapColor.QUARTZ)
                     .strength(0.2f)
                     .sound(SoundType.CHERRY_LEAVES)
                     .noOcclusion()
@@ -1310,6 +1798,15 @@ public class ModBlocks {
                     .noOcclusion()
                     .ignitedByLava()
                     .pushReaction(PushReaction.POPPED)));
+    public static final Block IVY = registerBlock("ivy",
+            properties -> new GlowLichenBlock(properties
+                    .mapColor(MapColor.PLANT)
+                    .strength(0.2f)
+                    .sound(SoundType.AZALEA_LEAVES)
+                    .noOcclusion()
+                    .noCollision()
+                    .ignitedByLava()
+                    .pushReaction(PushReaction.POPPED)));
     public static final Block REDSTONE_LANTERN = registerBlock("redstone_lantern",
             properties -> new LanternBlock(properties
                     .mapColor(MapColor.METAL)
@@ -1319,7 +1816,7 @@ public class ModBlocks {
                     .lightLevel(state -> 8)));
     public static final Block CALLIE_PLUSHIE = registerBlock("callie_plushie",
             properties -> new CalliePlushieBlock(properties
-                    .mapColor(MapColor.COLOR_GRAY)
+                    .mapColor(MapColor.DEEPSLATE)
                     .strength(0.8f, 0.8f)
                     .sound(SoundType.WOOL)
                     .noOcclusion()));
@@ -1389,6 +1886,8 @@ public class ModBlocks {
         FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.YELLOW_POPLAR_LEAF_PILE, 30, 60);
         FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.AZALEA_LEAF_PILE, 30, 60);
         FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.FLOWERING_AZALEA_LEAF_PILE, 30, 60);
+        FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.IVY, 15, 100);
+        FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.MOSS_SPROUTS, 15, 100);
         FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.OAK_HERRINGBONE, 5, 20);
         FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.SPRUCE_HERRINGBONE, 5, 20);
         FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.BIRCH_HERRINGBONE, 5, 20);

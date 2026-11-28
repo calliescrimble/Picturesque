@@ -2,6 +2,9 @@ package calliescrimble.picturesque.world;
 
 import calliescrimble.picturesque.Picturesque;
 import calliescrimble.picturesque.block.ModBlocks;
+import net.minecraft.core.HolderSet;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.Identifier;
@@ -12,9 +15,7 @@ import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.util.valueproviders.WeightedListInt;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.levelgen.feature.Feature;
-import net.minecraft.world.level.levelgen.feature.SimpleBlockFeature;
-import net.minecraft.world.level.levelgen.feature.TreeFeature;
+import net.minecraft.world.level.levelgen.feature.*;
 import net.minecraft.world.level.levelgen.feature.featuresize.TwoLayersFeatureSize;
 import net.minecraft.world.level.levelgen.feature.foliageplacers.BlobFoliagePlacer;
 import net.minecraft.world.level.levelgen.feature.foliageplacers.CherryFoliagePlacer;
@@ -30,6 +31,8 @@ public class ModFeatures {
     public static final ResourceKey<Feature> MAUVE_HEATHER_KEY = registerKey("mauve_heather");
     public static final ResourceKey<Feature> VIOLET_HEATHER_KEY = registerKey("violet_heather");
     public static final ResourceKey<Feature> WHITE_HEATHER_KEY = registerKey("white_heather");
+    public static final ResourceKey<Feature> MOSS_SPROUTS_KEY = registerKey("moss_sprouts");
+    public static final ResourceKey<Feature> IVY_KEY = registerKey("ivy");
 
 
     public static void bootstrap(BootstrapContext<Feature> context) {
@@ -114,6 +117,34 @@ public class ModFeatures {
                         BlockStateProvider.of(ModBlocks.WHITE_HEATHER)
                 )
         );
+
+        context.register(
+                MOSS_SPROUTS_KEY,
+                new SimpleBlockFeature(
+                        BlockStateProvider.of(ModBlocks.MOSS_SPROUTS)
+                )
+        );
+
+        context.register(
+                IVY_KEY,
+                new MultifaceGrowthFeature(
+                        ModBlocks.IVY,
+                        16,
+                        true,
+                        true,
+                        true,
+                        0.90F,
+                        HolderSet.direct(
+                                BuiltInRegistries.BLOCK.wrapAsHolder(Blocks.STONE),
+                                BuiltInRegistries.BLOCK.wrapAsHolder(Blocks.GRANITE),
+                                BuiltInRegistries.BLOCK.wrapAsHolder(Blocks.DIORITE),
+                                BuiltInRegistries.BLOCK.wrapAsHolder(Blocks.ANDESITE),
+                                BuiltInRegistries.BLOCK.wrapAsHolder(Blocks.DEEPSLATE),
+                                BuiltInRegistries.BLOCK.wrapAsHolder(Blocks.TUFF),
+                                BuiltInRegistries.BLOCK.wrapAsHolder(Blocks.CLAY),
+                                BuiltInRegistries.BLOCK.wrapAsHolder(Blocks.MOSS_BLOCK))
+                        ));
+
     }
 
 

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "picturesque:block/magenta_bricks",
-    "side": "picturesque:block/magenta_bricks",
-    "top": "picturesque:block/magenta_bricks"
-  }
-}

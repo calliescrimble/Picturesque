@@ -35,7 +35,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_STAIRS, Blocks.CALCITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_SLAB, Blocks.CALCITE, 2);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_WALL, Blocks.CALCITE);
-
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_BRICKS, Blocks.CALCITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_BRICK_STAIRS, Blocks.CALCITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_BRICK_STAIRS, ModBlocks.CALCITE_BRICKS);
@@ -43,7 +42,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_BRICK_SLAB, ModBlocks.CALCITE_BRICKS, 2);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_BRICK_WALL, Blocks.CALCITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_BRICK_WALL, ModBlocks.CALCITE_BRICKS);
-
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_TILES, Blocks.CALCITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_TILE_STAIRS, Blocks.CALCITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_TILE_STAIRS, ModBlocks.CALCITE_TILES);
@@ -51,10 +49,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_TILE_SLAB, ModBlocks.CALCITE_TILES, 2);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_TILE_WALL, Blocks.CALCITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CALCITE_TILE_WALL, ModBlocks.CALCITE_TILES);
-
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CHISELED_CALCITE_BRICKS, Blocks.CALCITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CHISELED_CALCITE_BRICKS, ModBlocks.CALCITE_BRICKS);
-
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.SMOOTH_BASALT_BRICKS, Blocks.SMOOTH_BASALT);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.SMOOTH_BASALT_BRICK_STAIRS, Blocks.SMOOTH_BASALT);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.SMOOTH_BASALT_BRICK_STAIRS, ModBlocks.SMOOTH_BASALT_BRICKS);
@@ -72,7 +68,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_GRANITE_BRICK_SLAB, ModBlocks.POLISHED_GRANITE_BRICKS, 2);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_GRANITE_BRICK_WALL, Blocks.GRANITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_GRANITE_BRICK_WALL, ModBlocks.POLISHED_GRANITE_BRICKS);
-
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_DIORITE_WALL, Blocks.DIORITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_DIORITE_WALL, Blocks.POLISHED_DIORITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_DIORITE_BRICKS, Blocks.DIORITE);
@@ -82,7 +77,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_DIORITE_BRICK_SLAB, ModBlocks.POLISHED_DIORITE_BRICKS, 2);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_DIORITE_BRICK_WALL, Blocks.DIORITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_DIORITE_BRICK_WALL, ModBlocks.POLISHED_DIORITE_BRICKS);
-
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_ANDESITE_WALL, Blocks.ANDESITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_ANDESITE_WALL, Blocks.POLISHED_ANDESITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_ANDESITE_BRICKS, Blocks.ANDESITE);
@@ -93,55 +87,173 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_ANDESITE_BRICK_WALL, Blocks.ANDESITE);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.POLISHED_ANDESITE_BRICK_WALL, ModBlocks.POLISHED_ANDESITE_BRICKS);
 
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_BRICK_STAIRS, ModBlocks.WHITE_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_BRICK_SLAB, ModBlocks.WHITE_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_BRICK_WALL, ModBlocks.WHITE_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_BRICK_STAIRS, ModBlocks.LIGHT_GRAY_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_BRICK_SLAB, ModBlocks.LIGHT_GRAY_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_BRICK_WALL, ModBlocks.LIGHT_GRAY_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_BRICK_STAIRS, ModBlocks.GRAY_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_BRICK_SLAB, ModBlocks.GRAY_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_BRICK_WALL, ModBlocks.GRAY_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_BRICK_STAIRS, ModBlocks.BLACK_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_BRICK_SLAB, ModBlocks.BLACK_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_BRICK_WALL, ModBlocks.BLACK_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_BRICK_STAIRS, ModBlocks.BROWN_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_BRICK_SLAB, ModBlocks.BROWN_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_BRICK_WALL, ModBlocks.BROWN_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_BRICK_STAIRS, ModBlocks.RED_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_BRICK_SLAB, ModBlocks.RED_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_BRICK_WALL, ModBlocks.RED_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_BRICK_STAIRS, ModBlocks.ORANGE_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_BRICK_SLAB, ModBlocks.ORANGE_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_BRICK_WALL, ModBlocks.ORANGE_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_BRICK_STAIRS, ModBlocks.YELLOW_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_BRICK_SLAB, ModBlocks.YELLOW_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_BRICK_WALL, ModBlocks.YELLOW_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_BRICK_STAIRS, ModBlocks.LIME_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_BRICK_SLAB, ModBlocks.LIME_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_BRICK_WALL, ModBlocks.LIME_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_BRICK_STAIRS, ModBlocks.GREEN_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_BRICK_SLAB, ModBlocks.GREEN_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_BRICK_WALL, ModBlocks.GREEN_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_BRICK_STAIRS, ModBlocks.CYAN_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_BRICK_SLAB, ModBlocks.CYAN_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_BRICK_WALL, ModBlocks.CYAN_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_BRICK_STAIRS, ModBlocks.LIGHT_BLUE_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_BRICK_SLAB, ModBlocks.LIGHT_BLUE_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_BRICK_WALL, ModBlocks.LIGHT_BLUE_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_BRICK_STAIRS, ModBlocks.BLUE_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_BRICK_SLAB, ModBlocks.BLUE_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_BRICK_WALL, ModBlocks.BLUE_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_BRICK_STAIRS, ModBlocks.PURPLE_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_BRICK_SLAB, ModBlocks.PURPLE_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_BRICK_WALL, ModBlocks.PURPLE_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_BRICK_STAIRS, ModBlocks.MAGENTA_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_BRICK_SLAB, ModBlocks.MAGENTA_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_BRICK_WALL, ModBlocks.MAGENTA_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_BRICK_STAIRS, ModBlocks.PINK_BRICKS);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_BRICK_SLAB, ModBlocks.PINK_BRICKS, 2);
-                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_BRICK_WALL, ModBlocks.PINK_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.SMOOTH_SANDSTONE_WALL, Blocks.SMOOTH_SANDSTONE);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.SMOOTH_RED_SANDSTONE_WALL, Blocks.SMOOTH_RED_SANDSTONE);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.STONE_WALL, Blocks.STONE);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.SMOOTH_QUARTZ_WALL, Blocks.SMOOTH_QUARTZ);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.QUARTZ_BRICK_STAIRS, Blocks.QUARTZ_BLOCK);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.QUARTZ_BRICK_STAIRS, Blocks.QUARTZ_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.QUARTZ_BRICK_SLAB, Blocks.QUARTZ_BLOCK, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.QUARTZ_BRICK_SLAB, Blocks.QUARTZ_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.QUARTZ_BRICK_WALL, Blocks.QUARTZ_BLOCK);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.QUARTZ_BRICK_WALL, Blocks.QUARTZ_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PACKED_MUD_STAIRS, Blocks.PACKED_MUD);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PACKED_MUD_SLAB, Blocks.PACKED_MUD, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PACKED_MUD_WALL, Blocks.PACKED_MUD);
 
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.TERRACOTTA_BRICKS, Blocks.TERRACOTTA);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.white());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.lightGray());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.gray());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.black());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.brown());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.red());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.orange());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.yellow());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.lime());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.green());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.cyan());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.lightBlue());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.blue());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.purple());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.magenta());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_BRICKS, Blocks.DYED_TERRACOTTA.pink());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.TERRACOTTA_TILES, Blocks.TERRACOTTA);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.white());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.lightGray());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.gray());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.black());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.brown());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.red());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.orange());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.yellow());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.lime());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.green());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.cyan());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.lightBlue());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.blue());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.purple());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.magenta());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_TILES, Blocks.DYED_TERRACOTTA.pink());
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.TERRACOTTA_TILES, ModBlocks.TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_TILES, ModBlocks.WHITE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_TILES, ModBlocks.GRAY_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_TILES, ModBlocks.BLACK_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_TILES, ModBlocks.BROWN_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_TILES, ModBlocks.RED_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_TILES, ModBlocks.ORANGE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_TILES, ModBlocks.YELLOW_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_TILES, ModBlocks.LIME_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_TILES, ModBlocks.GREEN_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_TILES, ModBlocks.CYAN_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_TILES, ModBlocks.BLUE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_TILES, ModBlocks.PURPLE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_TILES, ModBlocks.MAGENTA_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_TILES, ModBlocks.PINK_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.TERRACOTTA_BRICK_STAIRS, ModBlocks.TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.TERRACOTTA_BRICK_SLAB, ModBlocks.TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.TERRACOTTA_BRICK_WALL, ModBlocks.TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_BRICK_STAIRS, ModBlocks.WHITE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_BRICK_SLAB, ModBlocks.WHITE_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_BRICK_WALL, ModBlocks.WHITE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_STAIRS, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_SLAB, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_WALL, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_BRICK_STAIRS, ModBlocks.GRAY_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_BRICK_SLAB, ModBlocks.GRAY_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_BRICK_WALL, ModBlocks.GRAY_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_BRICK_STAIRS, ModBlocks.BLACK_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_BRICK_SLAB, ModBlocks.BLACK_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_BRICK_WALL, ModBlocks.BLACK_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_BRICK_STAIRS, ModBlocks.BROWN_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_BRICK_SLAB, ModBlocks.BROWN_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_BRICK_WALL, ModBlocks.BROWN_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_BRICK_STAIRS, ModBlocks.RED_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_BRICK_SLAB, ModBlocks.RED_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_BRICK_WALL, ModBlocks.RED_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_BRICK_STAIRS, ModBlocks.ORANGE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_BRICK_SLAB, ModBlocks.ORANGE_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_BRICK_WALL, ModBlocks.ORANGE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_BRICK_STAIRS, ModBlocks.YELLOW_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_BRICK_SLAB, ModBlocks.YELLOW_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_BRICK_WALL, ModBlocks.YELLOW_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_BRICK_STAIRS, ModBlocks.LIME_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_BRICK_SLAB, ModBlocks.LIME_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_BRICK_WALL, ModBlocks.LIME_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_BRICK_STAIRS, ModBlocks.GREEN_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_BRICK_SLAB, ModBlocks.GREEN_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_BRICK_WALL, ModBlocks.GREEN_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_BRICK_STAIRS, ModBlocks.CYAN_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_BRICK_SLAB, ModBlocks.CYAN_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_BRICK_WALL, ModBlocks.CYAN_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICK_STAIRS, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICK_SLAB, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICK_WALL, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_BRICK_STAIRS, ModBlocks.BLUE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_BRICK_SLAB, ModBlocks.BLUE_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_BRICK_WALL, ModBlocks.BLUE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_BRICK_STAIRS, ModBlocks.PURPLE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_BRICK_SLAB, ModBlocks.PURPLE_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_BRICK_WALL, ModBlocks.PURPLE_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_BRICK_STAIRS, ModBlocks.MAGENTA_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_BRICK_SLAB, ModBlocks.MAGENTA_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_BRICK_WALL, ModBlocks.MAGENTA_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_BRICK_STAIRS, ModBlocks.PINK_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_BRICK_SLAB, ModBlocks.PINK_TERRACOTTA_BRICKS, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_BRICK_WALL, ModBlocks.PINK_TERRACOTTA_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.TERRACOTTA_TILE_STAIRS, ModBlocks.TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.TERRACOTTA_TILE_SLAB, ModBlocks.TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.TERRACOTTA_TILE_WALL, ModBlocks.TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_TILE_STAIRS, ModBlocks.WHITE_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_TILE_SLAB, ModBlocks.WHITE_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_TILE_WALL, ModBlocks.WHITE_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILE_STAIRS, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILE_SLAB, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILE_WALL, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_TILE_STAIRS, ModBlocks.GRAY_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_TILE_SLAB, ModBlocks.GRAY_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_TILE_WALL, ModBlocks.GRAY_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_TILE_STAIRS, ModBlocks.BLACK_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_TILE_SLAB, ModBlocks.BLACK_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_TILE_WALL, ModBlocks.BLACK_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_TILE_STAIRS, ModBlocks.BROWN_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_TILE_SLAB, ModBlocks.BROWN_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_TILE_WALL, ModBlocks.BROWN_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_TILE_STAIRS, ModBlocks.RED_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_TILE_SLAB, ModBlocks.RED_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_TILE_WALL, ModBlocks.RED_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_TILE_STAIRS, ModBlocks.ORANGE_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_TILE_SLAB, ModBlocks.ORANGE_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_TILE_WALL, ModBlocks.ORANGE_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_TILE_STAIRS, ModBlocks.YELLOW_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_TILE_SLAB, ModBlocks.YELLOW_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_TILE_WALL, ModBlocks.YELLOW_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_TILE_STAIRS, ModBlocks.LIME_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_TILE_SLAB, ModBlocks.LIME_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_TILE_WALL, ModBlocks.LIME_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_TILE_STAIRS, ModBlocks.GREEN_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_TILE_SLAB, ModBlocks.GREEN_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_TILE_WALL, ModBlocks.GREEN_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_TILE_STAIRS, ModBlocks.CYAN_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_TILE_SLAB, ModBlocks.CYAN_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_TILE_WALL, ModBlocks.CYAN_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILE_STAIRS, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILE_SLAB, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILE_WALL, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_TILE_STAIRS, ModBlocks.BLUE_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_TILE_SLAB, ModBlocks.BLUE_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_TILE_WALL, ModBlocks.BLUE_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_TILE_STAIRS, ModBlocks.PURPLE_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_TILE_SLAB, ModBlocks.PURPLE_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_TILE_WALL, ModBlocks.PURPLE_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_TILE_STAIRS, ModBlocks.MAGENTA_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_TILE_SLAB, ModBlocks.MAGENTA_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_TILE_WALL, ModBlocks.MAGENTA_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_TILE_STAIRS, ModBlocks.PINK_TERRACOTTA_TILES);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_TILE_SLAB, ModBlocks.PINK_TERRACOTTA_TILES, 2);
+                stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_TILE_WALL, ModBlocks.PINK_TERRACOTTA_TILES);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.AMETHYST_STAIRS, Blocks.AMETHYST_BLOCK);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.AMETHYST_SLAB, Blocks.AMETHYST_BLOCK, 2);
                 stonecutterResultFromBase(RecipeCategory.MISC, ModBlocks.AMETHYST_WALL, Blocks.AMETHYST_BLOCK);
@@ -609,6 +721,55 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(ModBlocks.POLISHED_ANDESITE_BRICKS), has(ModBlocks.POLISHED_ANDESITE_BRICKS))
                         .save(output);
 
+                shaped(RecipeCategory.MISC, ModBlocks.SMOOTH_SANDSTONE_WALL, 6)
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .define('S', Blocks.SMOOTH_SANDSTONE)
+                        .unlockedBy(getHasName(Blocks.SMOOTH_SANDSTONE), has(Blocks.SMOOTH_SANDSTONE))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.SMOOTH_RED_SANDSTONE_WALL, 6)
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .define('S', Blocks.SMOOTH_RED_SANDSTONE)
+                        .unlockedBy(getHasName(Blocks.SMOOTH_RED_SANDSTONE), has(Blocks.SMOOTH_RED_SANDSTONE))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.STONE_WALL, 6)
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .define('S', Blocks.STONE)
+                        .unlockedBy(getHasName(Blocks.STONE), has(Blocks.STONE))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.SMOOTH_QUARTZ_WALL, 6)
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .define('S', Blocks.SMOOTH_QUARTZ)
+                        .unlockedBy(getHasName(Blocks.SMOOTH_QUARTZ), has(Blocks.SMOOTH_QUARTZ))
+                        .save(output);
+                stairBuilder(ModBlocks.QUARTZ_BRICK_STAIRS, Ingredient.of(Blocks.QUARTZ_BRICKS))
+                        .unlockedBy(getHasName(Blocks.QUARTZ_BRICKS), has(Blocks.QUARTZ_BRICKS))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.QUARTZ_BRICK_SLAB, Ingredient.of(Blocks.QUARTZ_BRICKS))
+                        .unlockedBy(getHasName(Blocks.QUARTZ_BRICKS), has(Blocks.QUARTZ_BRICKS))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.QUARTZ_BRICK_WALL, 6)
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .define('S', Blocks.QUARTZ_BRICKS)
+                        .unlockedBy(getHasName(Blocks.QUARTZ_BRICKS), has(Blocks.QUARTZ_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.PACKED_MUD_STAIRS, Ingredient.of(Blocks.PACKED_MUD))
+                        .unlockedBy(getHasName(Blocks.PACKED_MUD), has(Blocks.PACKED_MUD))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.PACKED_MUD_SLAB, Ingredient.of(Blocks.PACKED_MUD))
+                        .unlockedBy(getHasName(Blocks.PACKED_MUD), has(Blocks.PACKED_MUD))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.PACKED_MUD_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', Blocks.PACKED_MUD)
+                        .unlockedBy(getHasName(Blocks.PACKED_MUD), has(Blocks.PACKED_MUD))
+                        .save(output);
+
                 stairBuilder(ModBlocks.AMETHYST_STAIRS, Ingredient.of(Blocks.AMETHYST_BLOCK))
                         .unlockedBy(getHasName(Blocks.AMETHYST_BLOCK), has(Blocks.AMETHYST_BLOCK))
                         .save(output);
@@ -622,325 +783,617 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Blocks.AMETHYST_BLOCK), has(Blocks.AMETHYST_BLOCK))
                         .save(output);
 
-                shaped(RecipeCategory.MISC, ModBlocks.WHITE_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.white())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.TERRACOTTA)
+                        .unlockedBy(getHasName(Blocks.TERRACOTTA), has(Blocks.TERRACOTTA))
                         .save(output);
-                stairBuilder(ModBlocks.WHITE_BRICK_STAIRS, Ingredient.of(ModBlocks.WHITE_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.WHITE_BRICKS), has(ModBlocks.WHITE_BRICKS))
+                stairBuilder(ModBlocks.TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.TERRACOTTA_BRICKS), has(ModBlocks.TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.WHITE_BRICK_SLAB, Ingredient.of(ModBlocks.WHITE_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.WHITE_BRICKS), has(ModBlocks.WHITE_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.TERRACOTTA_BRICKS), has(ModBlocks.TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.WHITE_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.WHITE_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.WHITE_BRICKS), has(ModBlocks.WHITE_BRICKS))
+                        .define('P', ModBlocks.TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.TERRACOTTA_BRICKS), has(ModBlocks.TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.lightGray())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.white())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.white()), has(Blocks.DYED_TERRACOTTA.white()))
                         .save(output);
-                stairBuilder(ModBlocks.LIGHT_GRAY_BRICK_STAIRS, Ingredient.of(ModBlocks.LIGHT_GRAY_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.LIGHT_GRAY_BRICKS), has(ModBlocks.LIGHT_GRAY_BRICKS))
+                stairBuilder(ModBlocks.WHITE_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.WHITE_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.WHITE_TERRACOTTA_BRICKS), has(ModBlocks.WHITE_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_BRICK_SLAB, Ingredient.of(ModBlocks.LIGHT_GRAY_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.LIGHT_GRAY_BRICKS), has(ModBlocks.LIGHT_GRAY_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.WHITE_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.WHITE_TERRACOTTA_BRICKS), has(ModBlocks.WHITE_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.LIGHT_GRAY_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.LIGHT_GRAY_BRICKS), has(ModBlocks.LIGHT_GRAY_BRICKS))
+                        .define('P', ModBlocks.WHITE_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.WHITE_TERRACOTTA_BRICKS), has(ModBlocks.WHITE_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.GRAY_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.gray())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.lightGray())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.lightGray()), has(Blocks.DYED_TERRACOTTA.lightGray()))
                         .save(output);
-                stairBuilder(ModBlocks.GRAY_BRICK_STAIRS, Ingredient.of(ModBlocks.GRAY_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.GRAY_BRICKS), has(ModBlocks.GRAY_BRICKS))
+                stairBuilder(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS), has(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.GRAY_BRICK_SLAB, Ingredient.of(ModBlocks.GRAY_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.GRAY_BRICKS), has(ModBlocks.GRAY_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS), has(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.GRAY_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.GRAY_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.GRAY_BRICKS), has(ModBlocks.GRAY_BRICKS))
+                        .define('P', ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS), has(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.BLACK_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.black())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.gray())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.gray()), has(Blocks.DYED_TERRACOTTA.gray()))
                         .save(output);
-                stairBuilder(ModBlocks.BLACK_BRICK_STAIRS, Ingredient.of(ModBlocks.BLACK_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.BLACK_BRICKS), has(ModBlocks.BLACK_BRICKS))
+                stairBuilder(ModBlocks.GRAY_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.GRAY_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.GRAY_TERRACOTTA_BRICKS), has(ModBlocks.GRAY_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.BLACK_BRICK_SLAB, Ingredient.of(ModBlocks.BLACK_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.BLACK_BRICKS), has(ModBlocks.BLACK_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.GRAY_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.GRAY_TERRACOTTA_BRICKS), has(ModBlocks.GRAY_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.BLACK_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.BLACK_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.BLACK_BRICKS), has(ModBlocks.BLACK_BRICKS))
+                        .define('P', ModBlocks.GRAY_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.GRAY_TERRACOTTA_BRICKS), has(ModBlocks.GRAY_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.BROWN_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.brown())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.black())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.black()), has(Blocks.DYED_TERRACOTTA.black()))
                         .save(output);
-                stairBuilder(ModBlocks.BROWN_BRICK_STAIRS, Ingredient.of(ModBlocks.BROWN_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.BROWN_BRICKS), has(ModBlocks.BROWN_BRICKS))
+                stairBuilder(ModBlocks.BLACK_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.BLACK_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.BLACK_TERRACOTTA_BRICKS), has(ModBlocks.BLACK_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.BROWN_BRICK_SLAB, Ingredient.of(ModBlocks.BROWN_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.BROWN_BRICKS), has(ModBlocks.BROWN_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.BLACK_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.BLACK_TERRACOTTA_BRICKS), has(ModBlocks.BLACK_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.BROWN_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.BROWN_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.BROWN_BRICKS), has(ModBlocks.BROWN_BRICKS))
+                        .define('P', ModBlocks.BLACK_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.BLACK_TERRACOTTA_BRICKS), has(ModBlocks.BLACK_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.RED_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.red())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.brown())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.brown()), has(Blocks.DYED_TERRACOTTA.brown()))
                         .save(output);
-                stairBuilder(ModBlocks.RED_BRICK_STAIRS, Ingredient.of(ModBlocks.RED_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.RED_BRICKS), has(ModBlocks.RED_BRICKS))
+                stairBuilder(ModBlocks.BROWN_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.BROWN_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.BROWN_TERRACOTTA_BRICKS), has(ModBlocks.BROWN_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.RED_BRICK_SLAB, Ingredient.of(ModBlocks.RED_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.RED_BRICKS), has(ModBlocks.RED_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.BROWN_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.BROWN_TERRACOTTA_BRICKS), has(ModBlocks.BROWN_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.RED_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.RED_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.RED_BRICKS), has(ModBlocks.RED_BRICKS))
+                        .define('P', ModBlocks.BROWN_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.BROWN_TERRACOTTA_BRICKS), has(ModBlocks.BROWN_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.ORANGE_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.orange())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.red())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.red()), has(Blocks.DYED_TERRACOTTA.red()))
                         .save(output);
-                stairBuilder(ModBlocks.ORANGE_BRICK_STAIRS, Ingredient.of(ModBlocks.ORANGE_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.ORANGE_BRICKS), has(ModBlocks.ORANGE_BRICKS))
+                stairBuilder(ModBlocks.RED_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.RED_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.RED_TERRACOTTA_BRICKS), has(ModBlocks.RED_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.ORANGE_BRICK_SLAB, Ingredient.of(ModBlocks.ORANGE_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.ORANGE_BRICKS), has(ModBlocks.ORANGE_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.RED_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.RED_TERRACOTTA_BRICKS), has(ModBlocks.RED_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.ORANGE_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.ORANGE_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.ORANGE_BRICKS), has(ModBlocks.ORANGE_BRICKS))
+                        .define('P', ModBlocks.RED_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.RED_TERRACOTTA_BRICKS), has(ModBlocks.RED_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.YELLOW_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.yellow())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.orange())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.orange()), has(Blocks.DYED_TERRACOTTA.orange()))
                         .save(output);
-                stairBuilder(ModBlocks.YELLOW_BRICK_STAIRS, Ingredient.of(ModBlocks.YELLOW_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.YELLOW_BRICKS), has(ModBlocks.YELLOW_BRICKS))
+                stairBuilder(ModBlocks.ORANGE_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.ORANGE_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.ORANGE_TERRACOTTA_BRICKS), has(ModBlocks.ORANGE_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.YELLOW_BRICK_SLAB, Ingredient.of(ModBlocks.YELLOW_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.YELLOW_BRICKS), has(ModBlocks.YELLOW_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.ORANGE_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.ORANGE_TERRACOTTA_BRICKS), has(ModBlocks.ORANGE_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.YELLOW_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.YELLOW_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.YELLOW_BRICKS), has(ModBlocks.YELLOW_BRICKS))
+                        .define('P', ModBlocks.ORANGE_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.ORANGE_TERRACOTTA_BRICKS), has(ModBlocks.ORANGE_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.LIME_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.lime())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.yellow())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.yellow()), has(Blocks.DYED_TERRACOTTA.yellow()))
                         .save(output);
-                stairBuilder(ModBlocks.LIME_BRICK_STAIRS, Ingredient.of(ModBlocks.LIME_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.LIME_BRICKS), has(ModBlocks.LIME_BRICKS))
+                stairBuilder(ModBlocks.YELLOW_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.YELLOW_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.YELLOW_TERRACOTTA_BRICKS), has(ModBlocks.YELLOW_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.LIME_BRICK_SLAB, Ingredient.of(ModBlocks.LIME_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.LIME_BRICKS), has(ModBlocks.LIME_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.YELLOW_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.YELLOW_TERRACOTTA_BRICKS), has(ModBlocks.YELLOW_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.LIME_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.LIME_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.LIME_BRICKS), has(ModBlocks.LIME_BRICKS))
+                        .define('P', ModBlocks.YELLOW_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.YELLOW_TERRACOTTA_BRICKS), has(ModBlocks.YELLOW_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.GREEN_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.green())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.lime())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.lime()), has(Blocks.DYED_TERRACOTTA.lime()))
                         .save(output);
-                stairBuilder(ModBlocks.GREEN_BRICK_STAIRS, Ingredient.of(ModBlocks.GREEN_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.GREEN_BRICKS), has(ModBlocks.GREEN_BRICKS))
+                stairBuilder(ModBlocks.LIME_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.LIME_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.LIME_TERRACOTTA_BRICKS), has(ModBlocks.LIME_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.GREEN_BRICK_SLAB, Ingredient.of(ModBlocks.GREEN_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.GREEN_BRICKS), has(ModBlocks.GREEN_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.LIME_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.LIME_TERRACOTTA_BRICKS), has(ModBlocks.LIME_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.GREEN_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.GREEN_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.GREEN_BRICKS), has(ModBlocks.GREEN_BRICKS))
+                        .define('P', ModBlocks.LIME_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.LIME_TERRACOTTA_BRICKS), has(ModBlocks.LIME_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.CYAN_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.cyan())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.green())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.green()), has(Blocks.DYED_TERRACOTTA.green()))
                         .save(output);
-                stairBuilder(ModBlocks.CYAN_BRICK_STAIRS, Ingredient.of(ModBlocks.CYAN_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.CYAN_BRICKS), has(ModBlocks.CYAN_BRICKS))
+                stairBuilder(ModBlocks.GREEN_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.GREEN_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.GREEN_TERRACOTTA_BRICKS), has(ModBlocks.GREEN_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.CYAN_BRICK_SLAB, Ingredient.of(ModBlocks.CYAN_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.CYAN_BRICKS), has(ModBlocks.CYAN_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.GREEN_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.GREEN_TERRACOTTA_BRICKS), has(ModBlocks.GREEN_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.CYAN_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.CYAN_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.CYAN_BRICKS), has(ModBlocks.CYAN_BRICKS))
+                        .define('P', ModBlocks.GREEN_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.GREEN_TERRACOTTA_BRICKS), has(ModBlocks.GREEN_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.lightBlue())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.cyan())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.cyan()), has(Blocks.DYED_TERRACOTTA.cyan()))
                         .save(output);
-                stairBuilder(ModBlocks.LIGHT_BLUE_BRICK_STAIRS, Ingredient.of(ModBlocks.LIGHT_BLUE_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.LIGHT_BLUE_BRICKS), has(ModBlocks.LIGHT_BLUE_BRICKS))
+                stairBuilder(ModBlocks.CYAN_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.CYAN_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.CYAN_TERRACOTTA_BRICKS), has(ModBlocks.CYAN_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_BRICK_SLAB, Ingredient.of(ModBlocks.LIGHT_BLUE_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.LIGHT_BLUE_BRICKS), has(ModBlocks.LIGHT_BLUE_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.CYAN_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.CYAN_TERRACOTTA_BRICKS), has(ModBlocks.CYAN_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.LIGHT_BLUE_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.LIGHT_BLUE_BRICKS), has(ModBlocks.LIGHT_BLUE_BRICKS))
+                        .define('P', ModBlocks.CYAN_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.CYAN_TERRACOTTA_BRICKS), has(ModBlocks.CYAN_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.BLUE_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.blue())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.lightBlue())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.lightBlue()), has(Blocks.DYED_TERRACOTTA.lightBlue()))
                         .save(output);
-                stairBuilder(ModBlocks.BLUE_BRICK_STAIRS, Ingredient.of(ModBlocks.BLUE_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.BLUE_BRICKS), has(ModBlocks.BLUE_BRICKS))
+                stairBuilder(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS), has(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.BLUE_BRICK_SLAB, Ingredient.of(ModBlocks.BLUE_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.BLUE_BRICKS), has(ModBlocks.BLUE_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS), has(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.BLUE_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.BLUE_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.BLUE_BRICKS), has(ModBlocks.BLUE_BRICKS))
+                        .define('P', ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS), has(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.PURPLE_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.purple())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.blue())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.blue()), has(Blocks.DYED_TERRACOTTA.blue()))
                         .save(output);
-                stairBuilder(ModBlocks.PURPLE_BRICK_STAIRS, Ingredient.of(ModBlocks.PURPLE_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.PURPLE_BRICKS), has(ModBlocks.PURPLE_BRICKS))
+                stairBuilder(ModBlocks.BLUE_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.BLUE_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.BLUE_TERRACOTTA_BRICKS), has(ModBlocks.BLUE_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.PURPLE_BRICK_SLAB, Ingredient.of(ModBlocks.PURPLE_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.PURPLE_BRICKS), has(ModBlocks.PURPLE_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.BLUE_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.BLUE_TERRACOTTA_BRICKS), has(ModBlocks.BLUE_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.PURPLE_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.PURPLE_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.PURPLE_BRICKS), has(ModBlocks.PURPLE_BRICKS))
+                        .define('P', ModBlocks.BLUE_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.BLUE_TERRACOTTA_BRICKS), has(ModBlocks.BLUE_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.MAGENTA_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.magenta())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.purple())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.purple()), has(Blocks.DYED_TERRACOTTA.purple()))
                         .save(output);
-                stairBuilder(ModBlocks.MAGENTA_BRICK_STAIRS, Ingredient.of(ModBlocks.MAGENTA_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.MAGENTA_BRICKS), has(ModBlocks.MAGENTA_BRICKS))
+                stairBuilder(ModBlocks.PURPLE_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.PURPLE_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.PURPLE_TERRACOTTA_BRICKS), has(ModBlocks.PURPLE_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.MAGENTA_BRICK_SLAB, Ingredient.of(ModBlocks.MAGENTA_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.MAGENTA_BRICKS), has(ModBlocks.MAGENTA_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.PURPLE_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.PURPLE_TERRACOTTA_BRICKS), has(ModBlocks.PURPLE_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.MAGENTA_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.MAGENTA_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.MAGENTA_BRICKS), has(ModBlocks.MAGENTA_BRICKS))
+                        .define('P', ModBlocks.PURPLE_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.PURPLE_TERRACOTTA_BRICKS), has(ModBlocks.PURPLE_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.PINK_BRICKS, 8)
-                        .pattern("BBB")
-                        .pattern("BDB")
-                        .pattern("BBB")
-                        .define('B', Blocks.BRICKS)
-                        .define('D', Items.DYE.pink())
-                        .unlockedBy(getHasName(Blocks.BRICKS), has(Blocks.BRICKS))
+                shaped(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.magenta())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.magenta()), has(Blocks.DYED_TERRACOTTA.magenta()))
                         .save(output);
-                stairBuilder(ModBlocks.PINK_BRICK_STAIRS, Ingredient.of(ModBlocks.PINK_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.PINK_BRICKS), has(ModBlocks.PINK_BRICKS))
+                stairBuilder(ModBlocks.MAGENTA_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.MAGENTA_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.MAGENTA_TERRACOTTA_BRICKS), has(ModBlocks.MAGENTA_TERRACOTTA_BRICKS))
                         .save(output);
-                slabBuilder(RecipeCategory.MISC, ModBlocks.PINK_BRICK_SLAB, Ingredient.of(ModBlocks.PINK_BRICKS))
-                        .unlockedBy(getHasName(ModBlocks.PINK_BRICKS), has(ModBlocks.PINK_BRICKS))
+                slabBuilder(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.MAGENTA_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.MAGENTA_TERRACOTTA_BRICKS), has(ModBlocks.MAGENTA_TERRACOTTA_BRICKS))
                         .save(output);
-                shaped(RecipeCategory.MISC, ModBlocks.PINK_BRICK_WALL, 6)
+                shaped(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_BRICK_WALL, 6)
                         .pattern("PPP")
                         .pattern("PPP")
-                        .define('P', ModBlocks.PINK_BRICKS)
-                        .unlockedBy(getHasName(ModBlocks.PINK_BRICKS), has(ModBlocks.PINK_BRICKS))
+                        .define('P', ModBlocks.MAGENTA_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.MAGENTA_TERRACOTTA_BRICKS), has(ModBlocks.MAGENTA_TERRACOTTA_BRICKS))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_BRICKS, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', Blocks.DYED_TERRACOTTA.pink())
+                        .unlockedBy(getHasName(Blocks.DYED_TERRACOTTA.pink()), has(Blocks.DYED_TERRACOTTA.pink()))
+                        .save(output);
+                stairBuilder(ModBlocks.PINK_TERRACOTTA_BRICK_STAIRS, Ingredient.of(ModBlocks.PINK_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.PINK_TERRACOTTA_BRICKS), has(ModBlocks.PINK_TERRACOTTA_BRICKS))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_BRICK_SLAB, Ingredient.of(ModBlocks.PINK_TERRACOTTA_BRICKS))
+                        .unlockedBy(getHasName(ModBlocks.PINK_TERRACOTTA_BRICKS), has(ModBlocks.PINK_TERRACOTTA_BRICKS))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_BRICK_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.PINK_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.PINK_TERRACOTTA_BRICKS), has(ModBlocks.PINK_TERRACOTTA_BRICKS))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.TERRACOTTA_BRICKS), has(ModBlocks.TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.TERRACOTTA_TILES), has(ModBlocks.TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.TERRACOTTA_TILES), has(ModBlocks.TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.TERRACOTTA_TILES), has(ModBlocks.TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.WHITE_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.WHITE_TERRACOTTA_BRICKS), has(ModBlocks.WHITE_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.WHITE_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.WHITE_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.WHITE_TERRACOTTA_TILES), has(ModBlocks.WHITE_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.WHITE_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.WHITE_TERRACOTTA_TILES), has(ModBlocks.WHITE_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.WHITE_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.WHITE_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.WHITE_TERRACOTTA_TILES), has(ModBlocks.WHITE_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS), has(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES), has(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES), has(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_GRAY_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES), has(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.GRAY_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.GRAY_TERRACOTTA_BRICKS), has(ModBlocks.GRAY_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.GRAY_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.GRAY_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.GRAY_TERRACOTTA_TILES), has(ModBlocks.GRAY_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.GRAY_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.GRAY_TERRACOTTA_TILES), has(ModBlocks.GRAY_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.GRAY_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.GRAY_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.GRAY_TERRACOTTA_TILES), has(ModBlocks.GRAY_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.BLACK_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.BLACK_TERRACOTTA_BRICKS), has(ModBlocks.BLACK_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.BLACK_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.BLACK_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.BLACK_TERRACOTTA_TILES), has(ModBlocks.BLACK_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.BLACK_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.BLACK_TERRACOTTA_TILES), has(ModBlocks.BLACK_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.BLACK_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.BLACK_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.BLACK_TERRACOTTA_TILES), has(ModBlocks.BLACK_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.BROWN_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.BROWN_TERRACOTTA_BRICKS), has(ModBlocks.BROWN_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.BROWN_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.BROWN_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.BROWN_TERRACOTTA_TILES), has(ModBlocks.BROWN_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.BROWN_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.BROWN_TERRACOTTA_TILES), has(ModBlocks.BROWN_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.BROWN_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.BROWN_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.BROWN_TERRACOTTA_TILES), has(ModBlocks.BROWN_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.RED_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.RED_TERRACOTTA_BRICKS), has(ModBlocks.RED_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.RED_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.RED_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.RED_TERRACOTTA_TILES), has(ModBlocks.RED_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.RED_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.RED_TERRACOTTA_TILES), has(ModBlocks.RED_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.RED_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.RED_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.RED_TERRACOTTA_TILES), has(ModBlocks.RED_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.ORANGE_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.ORANGE_TERRACOTTA_BRICKS), has(ModBlocks.ORANGE_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.ORANGE_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.ORANGE_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.ORANGE_TERRACOTTA_TILES), has(ModBlocks.ORANGE_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.ORANGE_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.ORANGE_TERRACOTTA_TILES), has(ModBlocks.ORANGE_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.ORANGE_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.ORANGE_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.ORANGE_TERRACOTTA_TILES), has(ModBlocks.ORANGE_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.YELLOW_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.YELLOW_TERRACOTTA_BRICKS), has(ModBlocks.YELLOW_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.YELLOW_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.YELLOW_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.YELLOW_TERRACOTTA_TILES), has(ModBlocks.YELLOW_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.YELLOW_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.YELLOW_TERRACOTTA_TILES), has(ModBlocks.YELLOW_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.YELLOW_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.YELLOW_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.YELLOW_TERRACOTTA_TILES), has(ModBlocks.YELLOW_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.LIME_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.LIME_TERRACOTTA_BRICKS), has(ModBlocks.LIME_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.LIME_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.LIME_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.LIME_TERRACOTTA_TILES), has(ModBlocks.LIME_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.LIME_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.LIME_TERRACOTTA_TILES), has(ModBlocks.LIME_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.LIME_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.LIME_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.LIME_TERRACOTTA_TILES), has(ModBlocks.LIME_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.GREEN_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.GREEN_TERRACOTTA_BRICKS), has(ModBlocks.GREEN_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.GREEN_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.GREEN_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.GREEN_TERRACOTTA_TILES), has(ModBlocks.GREEN_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.GREEN_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.GREEN_TERRACOTTA_TILES), has(ModBlocks.GREEN_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.GREEN_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.GREEN_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.GREEN_TERRACOTTA_TILES), has(ModBlocks.GREEN_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.CYAN_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.CYAN_TERRACOTTA_BRICKS), has(ModBlocks.CYAN_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.CYAN_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.CYAN_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.CYAN_TERRACOTTA_TILES), has(ModBlocks.CYAN_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.CYAN_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.CYAN_TERRACOTTA_TILES), has(ModBlocks.CYAN_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.CYAN_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.CYAN_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.CYAN_TERRACOTTA_TILES), has(ModBlocks.CYAN_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS), has(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES), has(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES), has(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.LIGHT_BLUE_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES), has(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.BLUE_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.BLUE_TERRACOTTA_BRICKS), has(ModBlocks.BLUE_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.BLUE_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.BLUE_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.BLUE_TERRACOTTA_TILES), has(ModBlocks.BLUE_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.BLUE_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.BLUE_TERRACOTTA_TILES), has(ModBlocks.BLUE_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.BLUE_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.BLUE_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.BLUE_TERRACOTTA_TILES), has(ModBlocks.BLUE_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.PURPLE_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.PURPLE_TERRACOTTA_BRICKS), has(ModBlocks.PURPLE_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.PURPLE_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.PURPLE_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.PURPLE_TERRACOTTA_TILES), has(ModBlocks.PURPLE_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.PURPLE_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.PURPLE_TERRACOTTA_TILES), has(ModBlocks.PURPLE_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.PURPLE_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.PURPLE_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.PURPLE_TERRACOTTA_TILES), has(ModBlocks.PURPLE_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.MAGENTA_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.MAGENTA_TERRACOTTA_BRICKS), has(ModBlocks.MAGENTA_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.MAGENTA_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.MAGENTA_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.MAGENTA_TERRACOTTA_TILES), has(ModBlocks.MAGENTA_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.MAGENTA_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.MAGENTA_TERRACOTTA_TILES), has(ModBlocks.MAGENTA_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.MAGENTA_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.MAGENTA_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.MAGENTA_TERRACOTTA_TILES), has(ModBlocks.MAGENTA_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_TILES, 4)
+                        .pattern("TT")
+                        .pattern("TT")
+                        .define('T', ModBlocks.PINK_TERRACOTTA_BRICKS)
+                        .unlockedBy(getHasName(ModBlocks.PINK_TERRACOTTA_BRICKS), has(ModBlocks.PINK_TERRACOTTA_BRICKS))
+                        .save(output);
+                stairBuilder(ModBlocks.PINK_TERRACOTTA_TILE_STAIRS, Ingredient.of(ModBlocks.PINK_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.PINK_TERRACOTTA_TILES), has(ModBlocks.PINK_TERRACOTTA_TILES))
+                        .save(output);
+                slabBuilder(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_TILE_SLAB, Ingredient.of(ModBlocks.PINK_TERRACOTTA_TILES))
+                        .unlockedBy(getHasName(ModBlocks.PINK_TERRACOTTA_TILES), has(ModBlocks.PINK_TERRACOTTA_TILES))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.PINK_TERRACOTTA_TILE_WALL, 6)
+                        .pattern("PPP")
+                        .pattern("PPP")
+                        .define('P', ModBlocks.PINK_TERRACOTTA_TILES)
+                        .unlockedBy(getHasName(ModBlocks.PINK_TERRACOTTA_TILES), has(ModBlocks.PINK_TERRACOTTA_TILES))
                         .save(output);
 
                 shapeless(RecipeCategory.MISC, Items.DYE.orange())

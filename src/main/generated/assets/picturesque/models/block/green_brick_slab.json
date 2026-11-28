@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "picturesque:block/green_bricks",
-    "side": "picturesque:block/green_bricks",
-    "top": "picturesque:block/green_bricks"
-  }
-}

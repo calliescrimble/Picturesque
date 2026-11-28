@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "picturesque:block/orange_bricks",
-    "side": "picturesque:block/orange_bricks",
-    "top": "picturesque:block/orange_bricks"
-  }
-}

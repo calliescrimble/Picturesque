@@ -4,7 +4,6 @@ import calliescrimble.picturesque.block.ModBlocks;
 import calliescrimble.picturesque.item.ModItems;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
-import net.minecraft.client.data.*;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.model.ModelTemplates;
@@ -49,6 +48,12 @@ public class ModModelProvider extends FabricModelProvider {
         BlockModelGenerators.BlockFamilyProvider dioriteBrickPool = blockStateModelGenerator.family(ModBlocks.POLISHED_DIORITE_BRICKS);
         BlockModelGenerators.BlockFamilyProvider andesiteBrickPool = blockStateModelGenerator.family(ModBlocks.POLISHED_ANDESITE_BRICKS);
         BlockModelGenerators.BlockFamilyProvider amethystPool = blockStateModelGenerator.family(Blocks.AMETHYST_BLOCK);
+        BlockModelGenerators.BlockFamilyProvider smoothSandstonePool = blockStateModelGenerator.family(Blocks.SMOOTH_SANDSTONE);
+        BlockModelGenerators.BlockFamilyProvider smoothRedSandstonePool = blockStateModelGenerator.family(Blocks.SMOOTH_RED_SANDSTONE);
+        BlockModelGenerators.BlockFamilyProvider smoothQuartzPool = blockStateModelGenerator.family(Blocks.SMOOTH_QUARTZ);
+        BlockModelGenerators.BlockFamilyProvider stonePool = blockStateModelGenerator.family(Blocks.STONE);
+        BlockModelGenerators.BlockFamilyProvider packedMudPool = blockStateModelGenerator.family(Blocks.PACKED_MUD);
+        BlockModelGenerators.BlockFamilyProvider quartzBrickPool = blockStateModelGenerator.family(Blocks.QUARTZ_BRICKS);
 
         BlockModelGenerators.BlockFamilyProvider oakMosaicPool = blockStateModelGenerator.family(ModBlocks.OAK_MOSAIC);
         BlockModelGenerators.BlockFamilyProvider spruceMosaicPool = blockStateModelGenerator.family(ModBlocks.SPRUCE_MOSAIC);
@@ -139,90 +144,192 @@ public class ModModelProvider extends FabricModelProvider {
         andesiteBrickPool.stairs(ModBlocks.POLISHED_ANDESITE_BRICK_STAIRS);
         andesiteBrickPool.slab(ModBlocks.POLISHED_ANDESITE_BRICK_SLAB);
         andesiteBrickPool.wall(ModBlocks.POLISHED_ANDESITE_BRICK_WALL);
+        smoothSandstonePool.wall(ModBlocks.SMOOTH_SANDSTONE_WALL);
+        smoothRedSandstonePool.wall(ModBlocks.SMOOTH_RED_SANDSTONE_WALL);
+        smoothQuartzPool.wall(ModBlocks.SMOOTH_QUARTZ_WALL);
+        stonePool.wall(ModBlocks.STONE_WALL);
+        quartzBrickPool.stairs(ModBlocks.QUARTZ_BRICK_STAIRS);
+        quartzBrickPool.slab(ModBlocks.QUARTZ_BRICK_SLAB);
+        quartzBrickPool.wall(ModBlocks.QUARTZ_BRICK_WALL);
+        packedMudPool.stairs(ModBlocks.PACKED_MUD_STAIRS);
+        packedMudPool.slab(ModBlocks.PACKED_MUD_SLAB);
+        packedMudPool.wall(ModBlocks.PACKED_MUD_WALL);
         amethystPool.stairs(ModBlocks.AMETHYST_STAIRS);
         amethystPool.slab(ModBlocks.AMETHYST_SLAB);
         amethystPool.wall(ModBlocks.AMETHYST_WALL);
 
-        BlockModelGenerators.BlockFamilyProvider whiteBrickPool =
-                blockStateModelGenerator.family(ModBlocks.WHITE_BRICKS);
-        whiteBrickPool.stairs(ModBlocks.WHITE_BRICK_STAIRS);
-        whiteBrickPool.slab(ModBlocks.WHITE_BRICK_SLAB);
-        whiteBrickPool.wall(ModBlocks.WHITE_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider lightGrayBrickPool =
-                blockStateModelGenerator.family(ModBlocks.LIGHT_GRAY_BRICKS);
-        lightGrayBrickPool.stairs(ModBlocks.LIGHT_GRAY_BRICK_STAIRS);
-        lightGrayBrickPool.slab(ModBlocks.LIGHT_GRAY_BRICK_SLAB);
-        lightGrayBrickPool.wall(ModBlocks.LIGHT_GRAY_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider grayBrickPool =
-                blockStateModelGenerator.family(ModBlocks.GRAY_BRICKS);
-        grayBrickPool.stairs(ModBlocks.GRAY_BRICK_STAIRS);
-        grayBrickPool.slab(ModBlocks.GRAY_BRICK_SLAB);
-        grayBrickPool.wall(ModBlocks.GRAY_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider blackBrickPool =
-                blockStateModelGenerator.family(ModBlocks.BLACK_BRICKS);
-        blackBrickPool.stairs(ModBlocks.BLACK_BRICK_STAIRS);
-        blackBrickPool.slab(ModBlocks.BLACK_BRICK_SLAB);
-        blackBrickPool.wall(ModBlocks.BLACK_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider brownBrickPool =
-                blockStateModelGenerator.family(ModBlocks.BROWN_BRICKS);
-        brownBrickPool.stairs(ModBlocks.BROWN_BRICK_STAIRS);
-        brownBrickPool.slab(ModBlocks.BROWN_BRICK_SLAB);
-        brownBrickPool.wall(ModBlocks.BROWN_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider redBrickPool =
-                blockStateModelGenerator.family(ModBlocks.RED_BRICKS);
-        redBrickPool.stairs(ModBlocks.RED_BRICK_STAIRS);
-        redBrickPool.slab(ModBlocks.RED_BRICK_SLAB);
-        redBrickPool.wall(ModBlocks.RED_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider orangeBrickPool =
-                blockStateModelGenerator.family(ModBlocks.ORANGE_BRICKS);
-        orangeBrickPool.stairs(ModBlocks.ORANGE_BRICK_STAIRS);
-        orangeBrickPool.slab(ModBlocks.ORANGE_BRICK_SLAB);
-        orangeBrickPool.wall(ModBlocks.ORANGE_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider yellowBrickPool =
-                blockStateModelGenerator.family(ModBlocks.YELLOW_BRICKS);
-        yellowBrickPool.stairs(ModBlocks.YELLOW_BRICK_STAIRS);
-        yellowBrickPool.slab(ModBlocks.YELLOW_BRICK_SLAB);
-        yellowBrickPool.wall(ModBlocks.YELLOW_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider limeBrickPool =
-                blockStateModelGenerator.family(ModBlocks.LIME_BRICKS);
-        limeBrickPool.stairs(ModBlocks.LIME_BRICK_STAIRS);
-        limeBrickPool.slab(ModBlocks.LIME_BRICK_SLAB);
-        limeBrickPool.wall(ModBlocks.LIME_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider greenBrickPool =
-                blockStateModelGenerator.family(ModBlocks.GREEN_BRICKS);
-        greenBrickPool.stairs(ModBlocks.GREEN_BRICK_STAIRS);
-        greenBrickPool.slab(ModBlocks.GREEN_BRICK_SLAB);
-        greenBrickPool.wall(ModBlocks.GREEN_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider cyanBrickPool =
-                blockStateModelGenerator.family(ModBlocks.CYAN_BRICKS);
-        cyanBrickPool.stairs(ModBlocks.CYAN_BRICK_STAIRS);
-        cyanBrickPool.slab(ModBlocks.CYAN_BRICK_SLAB);
-        cyanBrickPool.wall(ModBlocks.CYAN_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider lightBlueBrickPool =
-                blockStateModelGenerator.family(ModBlocks.LIGHT_BLUE_BRICKS);
-        lightBlueBrickPool.stairs(ModBlocks.LIGHT_BLUE_BRICK_STAIRS);
-        lightBlueBrickPool.slab(ModBlocks.LIGHT_BLUE_BRICK_SLAB);
-        lightBlueBrickPool.wall(ModBlocks.LIGHT_BLUE_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider blueBrickPool =
-                blockStateModelGenerator.family(ModBlocks.BLUE_BRICKS);
-        blueBrickPool.stairs(ModBlocks.BLUE_BRICK_STAIRS);
-        blueBrickPool.slab(ModBlocks.BLUE_BRICK_SLAB);
-        blueBrickPool.wall(ModBlocks.BLUE_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider purpleBrickPool =
-                blockStateModelGenerator.family(ModBlocks.PURPLE_BRICKS);
-        purpleBrickPool.stairs(ModBlocks.PURPLE_BRICK_STAIRS);
-        purpleBrickPool.slab(ModBlocks.PURPLE_BRICK_SLAB);
-        purpleBrickPool.wall(ModBlocks.PURPLE_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider magentaBrickPool =
-                blockStateModelGenerator.family(ModBlocks.MAGENTA_BRICKS);
-        magentaBrickPool.stairs(ModBlocks.MAGENTA_BRICK_STAIRS);
-        magentaBrickPool.slab(ModBlocks.MAGENTA_BRICK_SLAB);
-        magentaBrickPool.wall(ModBlocks.MAGENTA_BRICK_WALL);
-        BlockModelGenerators.BlockFamilyProvider pinkBrickPool =
-                blockStateModelGenerator.family(ModBlocks.PINK_BRICKS);
-        pinkBrickPool.stairs(ModBlocks.PINK_BRICK_STAIRS);
-        pinkBrickPool.slab(ModBlocks.PINK_BRICK_SLAB);
-        pinkBrickPool.wall(ModBlocks.PINK_BRICK_WALL);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.TUNDRA_MOSS);
+
+        BlockModelGenerators.BlockFamilyProvider terracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.TERRACOTTA_BRICKS);
+        terracottaBrickPool.stairs(ModBlocks.TERRACOTTA_BRICK_STAIRS);
+        terracottaBrickPool.slab(ModBlocks.TERRACOTTA_BRICK_SLAB);
+        terracottaBrickPool.wall(ModBlocks.TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider whiteTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.WHITE_TERRACOTTA_BRICKS);
+        whiteTerracottaBrickPool.stairs(ModBlocks.WHITE_TERRACOTTA_BRICK_STAIRS);
+        whiteTerracottaBrickPool.slab(ModBlocks.WHITE_TERRACOTTA_BRICK_SLAB);
+        whiteTerracottaBrickPool.wall(ModBlocks.WHITE_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider lightGrayTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS);
+        lightGrayTerracottaBrickPool.stairs(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_STAIRS);
+        lightGrayTerracottaBrickPool.slab(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_SLAB);
+        lightGrayTerracottaBrickPool.wall(ModBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider grayTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.GRAY_TERRACOTTA_BRICKS);
+        grayTerracottaBrickPool.stairs(ModBlocks.GRAY_TERRACOTTA_BRICK_STAIRS);
+        grayTerracottaBrickPool.slab(ModBlocks.GRAY_TERRACOTTA_BRICK_SLAB);
+        grayTerracottaBrickPool.wall(ModBlocks.GRAY_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider blackTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.BLACK_TERRACOTTA_BRICKS);
+        blackTerracottaBrickPool.stairs(ModBlocks.BLACK_TERRACOTTA_BRICK_STAIRS);
+        blackTerracottaBrickPool.slab(ModBlocks.BLACK_TERRACOTTA_BRICK_SLAB);
+        blackTerracottaBrickPool.wall(ModBlocks.BLACK_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider brownTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.BROWN_TERRACOTTA_BRICKS);
+        brownTerracottaBrickPool.stairs(ModBlocks.BROWN_TERRACOTTA_BRICK_STAIRS);
+        brownTerracottaBrickPool.slab(ModBlocks.BROWN_TERRACOTTA_BRICK_SLAB);
+        brownTerracottaBrickPool.wall(ModBlocks.BROWN_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider redTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.RED_TERRACOTTA_BRICKS);
+        redTerracottaBrickPool.stairs(ModBlocks.RED_TERRACOTTA_BRICK_STAIRS);
+        redTerracottaBrickPool.slab(ModBlocks.RED_TERRACOTTA_BRICK_SLAB);
+        redTerracottaBrickPool.wall(ModBlocks.RED_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider orangeTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.ORANGE_TERRACOTTA_BRICKS);
+        orangeTerracottaBrickPool.stairs(ModBlocks.ORANGE_TERRACOTTA_BRICK_STAIRS);
+        orangeTerracottaBrickPool.slab(ModBlocks.ORANGE_TERRACOTTA_BRICK_SLAB);
+        orangeTerracottaBrickPool.wall(ModBlocks.ORANGE_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider yellowTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.YELLOW_TERRACOTTA_BRICKS);
+        yellowTerracottaBrickPool.stairs(ModBlocks.YELLOW_TERRACOTTA_BRICK_STAIRS);
+        yellowTerracottaBrickPool.slab(ModBlocks.YELLOW_TERRACOTTA_BRICK_SLAB);
+        yellowTerracottaBrickPool.wall(ModBlocks.YELLOW_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider limeTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.LIME_TERRACOTTA_BRICKS);
+        limeTerracottaBrickPool.stairs(ModBlocks.LIME_TERRACOTTA_BRICK_STAIRS);
+        limeTerracottaBrickPool.slab(ModBlocks.LIME_TERRACOTTA_BRICK_SLAB);
+        limeTerracottaBrickPool.wall(ModBlocks.LIME_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider greenTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.GREEN_TERRACOTTA_BRICKS);
+        greenTerracottaBrickPool.stairs(ModBlocks.GREEN_TERRACOTTA_BRICK_STAIRS);
+        greenTerracottaBrickPool.slab(ModBlocks.GREEN_TERRACOTTA_BRICK_SLAB);
+        greenTerracottaBrickPool.wall(ModBlocks.GREEN_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider cyanTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.CYAN_TERRACOTTA_BRICKS);
+        cyanTerracottaBrickPool.stairs(ModBlocks.CYAN_TERRACOTTA_BRICK_STAIRS);
+        cyanTerracottaBrickPool.slab(ModBlocks.CYAN_TERRACOTTA_BRICK_SLAB);
+        cyanTerracottaBrickPool.wall(ModBlocks.CYAN_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider lightBlueTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICKS);
+        lightBlueTerracottaBrickPool.stairs(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICK_STAIRS);
+        lightBlueTerracottaBrickPool.slab(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICK_SLAB);
+        lightBlueTerracottaBrickPool.wall(ModBlocks.LIGHT_BLUE_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider blueTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.BLUE_TERRACOTTA_BRICKS);
+        blueTerracottaBrickPool.stairs(ModBlocks.BLUE_TERRACOTTA_BRICK_STAIRS);
+        blueTerracottaBrickPool.slab(ModBlocks.BLUE_TERRACOTTA_BRICK_SLAB);
+        blueTerracottaBrickPool.wall(ModBlocks.BLUE_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider purpleTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.PURPLE_TERRACOTTA_BRICKS);
+        purpleTerracottaBrickPool.stairs(ModBlocks.PURPLE_TERRACOTTA_BRICK_STAIRS);
+        purpleTerracottaBrickPool.slab(ModBlocks.PURPLE_TERRACOTTA_BRICK_SLAB);
+        purpleTerracottaBrickPool.wall(ModBlocks.PURPLE_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider magentaTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.MAGENTA_TERRACOTTA_BRICKS);
+        magentaTerracottaBrickPool.stairs(ModBlocks.MAGENTA_TERRACOTTA_BRICK_STAIRS);
+        magentaTerracottaBrickPool.slab(ModBlocks.MAGENTA_TERRACOTTA_BRICK_SLAB);
+        magentaTerracottaBrickPool.wall(ModBlocks.MAGENTA_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider pinkTerracottaBrickPool =
+                blockStateModelGenerator.family(ModBlocks.PINK_TERRACOTTA_BRICKS);
+        pinkTerracottaBrickPool.stairs(ModBlocks.PINK_TERRACOTTA_BRICK_STAIRS);
+        pinkTerracottaBrickPool.slab(ModBlocks.PINK_TERRACOTTA_BRICK_SLAB);
+        pinkTerracottaBrickPool.wall(ModBlocks.PINK_TERRACOTTA_BRICK_WALL);
+        BlockModelGenerators.BlockFamilyProvider terracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.TERRACOTTA_TILES);
+        terracottaTilePool.stairs(ModBlocks.TERRACOTTA_TILE_STAIRS);
+        terracottaTilePool.slab(ModBlocks.TERRACOTTA_TILE_SLAB);
+        terracottaTilePool.wall(ModBlocks.TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider whiteTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.WHITE_TERRACOTTA_TILES);
+        whiteTerracottaTilePool.stairs(ModBlocks.WHITE_TERRACOTTA_TILE_STAIRS);
+        whiteTerracottaTilePool.slab(ModBlocks.WHITE_TERRACOTTA_TILE_SLAB);
+        whiteTerracottaTilePool.wall(ModBlocks.WHITE_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider lightGrayTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILES);
+        lightGrayTerracottaTilePool.stairs(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILE_STAIRS);
+        lightGrayTerracottaTilePool.slab(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILE_SLAB);
+        lightGrayTerracottaTilePool.wall(ModBlocks.LIGHT_GRAY_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider grayTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.GRAY_TERRACOTTA_TILES);
+        grayTerracottaTilePool.stairs(ModBlocks.GRAY_TERRACOTTA_TILE_STAIRS);
+        grayTerracottaTilePool.slab(ModBlocks.GRAY_TERRACOTTA_TILE_SLAB);
+        grayTerracottaTilePool.wall(ModBlocks.GRAY_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider blackTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.BLACK_TERRACOTTA_TILES);
+        blackTerracottaTilePool.stairs(ModBlocks.BLACK_TERRACOTTA_TILE_STAIRS);
+        blackTerracottaTilePool.slab(ModBlocks.BLACK_TERRACOTTA_TILE_SLAB);
+        blackTerracottaTilePool.wall(ModBlocks.BLACK_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider brownTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.BROWN_TERRACOTTA_TILES);
+        brownTerracottaTilePool.stairs(ModBlocks.BROWN_TERRACOTTA_TILE_STAIRS);
+        brownTerracottaTilePool.slab(ModBlocks.BROWN_TERRACOTTA_TILE_SLAB);
+        brownTerracottaTilePool.wall(ModBlocks.BROWN_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider redTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.RED_TERRACOTTA_TILES);
+        redTerracottaTilePool.stairs(ModBlocks.RED_TERRACOTTA_TILE_STAIRS);
+        redTerracottaTilePool.slab(ModBlocks.RED_TERRACOTTA_TILE_SLAB);
+        redTerracottaTilePool.wall(ModBlocks.RED_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider orangeTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.ORANGE_TERRACOTTA_TILES);
+        orangeTerracottaTilePool.stairs(ModBlocks.ORANGE_TERRACOTTA_TILE_STAIRS);
+        orangeTerracottaTilePool.slab(ModBlocks.ORANGE_TERRACOTTA_TILE_SLAB);
+        orangeTerracottaTilePool.wall(ModBlocks.ORANGE_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider yellowTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.YELLOW_TERRACOTTA_TILES);
+        yellowTerracottaTilePool.stairs(ModBlocks.YELLOW_TERRACOTTA_TILE_STAIRS);
+        yellowTerracottaTilePool.slab(ModBlocks.YELLOW_TERRACOTTA_TILE_SLAB);
+        yellowTerracottaTilePool.wall(ModBlocks.YELLOW_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider limeTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.LIME_TERRACOTTA_TILES);
+        limeTerracottaTilePool.stairs(ModBlocks.LIME_TERRACOTTA_TILE_STAIRS);
+        limeTerracottaTilePool.slab(ModBlocks.LIME_TERRACOTTA_TILE_SLAB);
+        limeTerracottaTilePool.wall(ModBlocks.LIME_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider greenTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.GREEN_TERRACOTTA_TILES);
+        greenTerracottaTilePool.stairs(ModBlocks.GREEN_TERRACOTTA_TILE_STAIRS);
+        greenTerracottaTilePool.slab(ModBlocks.GREEN_TERRACOTTA_TILE_SLAB);
+        greenTerracottaTilePool.wall(ModBlocks.GREEN_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider cyanTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.CYAN_TERRACOTTA_TILES);
+        cyanTerracottaTilePool.stairs(ModBlocks.CYAN_TERRACOTTA_TILE_STAIRS);
+        cyanTerracottaTilePool.slab(ModBlocks.CYAN_TERRACOTTA_TILE_SLAB);
+        cyanTerracottaTilePool.wall(ModBlocks.CYAN_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider lightBlueTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILES);
+        lightBlueTerracottaTilePool.stairs(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILE_STAIRS);
+        lightBlueTerracottaTilePool.slab(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILE_SLAB);
+        lightBlueTerracottaTilePool.wall(ModBlocks.LIGHT_BLUE_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider blueTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.BLUE_TERRACOTTA_TILES);
+        blueTerracottaTilePool.stairs(ModBlocks.BLUE_TERRACOTTA_TILE_STAIRS);
+        blueTerracottaTilePool.slab(ModBlocks.BLUE_TERRACOTTA_TILE_SLAB);
+        blueTerracottaTilePool.wall(ModBlocks.BLUE_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider purpleTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.PURPLE_TERRACOTTA_TILES);
+        purpleTerracottaTilePool.stairs(ModBlocks.PURPLE_TERRACOTTA_TILE_STAIRS);
+        purpleTerracottaTilePool.slab(ModBlocks.PURPLE_TERRACOTTA_TILE_SLAB);
+        purpleTerracottaTilePool.wall(ModBlocks.PURPLE_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider magentaTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.MAGENTA_TERRACOTTA_TILES);
+        magentaTerracottaTilePool.stairs(ModBlocks.MAGENTA_TERRACOTTA_TILE_STAIRS);
+        magentaTerracottaTilePool.slab(ModBlocks.MAGENTA_TERRACOTTA_TILE_SLAB);
+        magentaTerracottaTilePool.wall(ModBlocks.MAGENTA_TERRACOTTA_TILE_WALL);
+        BlockModelGenerators.BlockFamilyProvider pinkTerracottaTilePool =
+                blockStateModelGenerator.family(ModBlocks.PINK_TERRACOTTA_TILES);
+        pinkTerracottaTilePool.stairs(ModBlocks.PINK_TERRACOTTA_TILE_STAIRS);
+        pinkTerracottaTilePool.slab(ModBlocks.PINK_TERRACOTTA_TILE_SLAB);
+        pinkTerracottaTilePool.wall(ModBlocks.PINK_TERRACOTTA_TILE_WALL);
 
         blockStateModelGenerator.createPlant(ModBlocks.ASPEN_SAPLING, ModBlocks.ASPEN_SAPLING_POT, BlockModelGenerators.PlantType.NOT_TINTED);
         blockStateModelGenerator.createPlant(ModBlocks.WHITE_CHERRY_SAPLING, ModBlocks.WHITE_CHERRY_SAPLING_POT, BlockModelGenerators.PlantType.NOT_TINTED);
@@ -230,6 +337,7 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.createCrossBlock(ModBlocks.VIOLET_HEATHER, BlockModelGenerators.PlantType.NOT_TINTED);
         blockStateModelGenerator.createCrossBlock(ModBlocks.MAUVE_HEATHER, BlockModelGenerators.PlantType.NOT_TINTED);
         blockStateModelGenerator.createCrossBlock(ModBlocks.WHITE_HEATHER, BlockModelGenerators.PlantType.NOT_TINTED);
+        blockStateModelGenerator.createCrossBlock(ModBlocks.MOSS_SPROUTS, BlockModelGenerators.PlantType.NOT_TINTED);
         blockStateModelGenerator.createLantern(ModBlocks.REDSTONE_LANTERN);
         blockStateModelGenerator.createNonTemplateHorizontalBlock(ModBlocks.CALLIE_PLUSHIE);
         blockStateModelGenerator.createNonTemplateHorizontalBlock(ModBlocks.CYNTHIA_PLUSHIE);
@@ -255,6 +363,7 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.generateFlatItem(ModBlocks.VIOLET_HEATHER.asItem(), ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(ModBlocks.MAUVE_HEATHER.asItem(), ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(ModBlocks.WHITE_HEATHER.asItem(), ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModBlocks.MOSS_SPROUTS.asItem(), ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(ModItems.ASPEN_BOAT, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(ModItems.ASPEN_CHEST_BOAT, ModelTemplates.FLAT_ITEM);
 

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:random_neighbor_spread",
+  "block": {
+    "id": "minecraft:smooth_basalt"
+  },
+  "accepted_neighbors": "minecraft:air",
+  "can_replace": {
+    "type": "minecraft:matching_blocks",
+    "blocks": "minecraft:deepslate"
+  },
+  "attempts": 80,
+  "xz_offset": 4,
+  "y_offset": 0
+}

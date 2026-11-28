@@ -6,6 +6,7 @@ import calliescrimble.picturesque.item.ModEntityTypes;
 import calliescrimble.picturesque.item.ModItems;
 import calliescrimble.picturesque.item.ModLootTableModifiers;
 import calliescrimble.picturesque.particle.ModParticles;
+import calliescrimble.picturesque.world.ModFeatures;
 import calliescrimble.picturesque.world.gen.ModWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;

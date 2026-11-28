@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:disk",
+  "radius": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 3,
+    "max_inclusive": 7
+  },
+  "half_height": 1,
+  "state_provider": {
+    "id": "picturesque:tundra_moss"
+  },
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": "minecraft:deepslate"
+  }
+}

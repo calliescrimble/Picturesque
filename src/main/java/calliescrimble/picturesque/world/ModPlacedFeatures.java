@@ -2,6 +2,7 @@ package calliescrimble.picturesque.world;
 
 import calliescrimble.picturesque.Picturesque;
 import calliescrimble.picturesque.block.ModBlocks;
+import net.minecraft.core.Direction;
 import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
@@ -9,15 +10,14 @@ import net.minecraft.data.worldgen.placement.PlacementUtils;
 import net.minecraft.data.worldgen.placement.VegetationPlacements;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.valueproviders.UniformInt;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.levelgen.Heightmap;
+import net.minecraft.world.level.levelgen.VerticalAnchor;
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate;
 import net.minecraft.world.level.levelgen.feature.Feature;
-import net.minecraft.world.level.levelgen.placement.BiomeFilter;
-import net.minecraft.world.level.levelgen.placement.BlockPredicateFilter;
-import net.minecraft.world.level.levelgen.placement.CountPlacement;
-import net.minecraft.world.level.levelgen.placement.InSquarePlacement;
-import net.minecraft.world.level.levelgen.placement.PlacedFeature;
-import net.minecraft.world.level.levelgen.placement.OffsetPlacement;
-import net.minecraft.world.level.levelgen.placement.RarityFilter;
+import net.minecraft.world.level.levelgen.heightproviders.UniformHeight;
+import net.minecraft.world.level.levelgen.placement.*;
 
 import java.util.List;
 
@@ -29,6 +29,8 @@ public class ModPlacedFeatures {
     public static final ResourceKey<PlacedFeature> MAUVE_HEATHER_PLACED_KEY = registerKey("mauve_heather_placed");
     public static final ResourceKey<PlacedFeature> VIOLET_HEATHER_PLACED_KEY = registerKey("violet_heather_placed");
     public static final ResourceKey<PlacedFeature> WHITE_HEATHER_PLACED_KEY = registerKey("white_heather_placed");
+    public static final ResourceKey<PlacedFeature> MOSS_SPROUTS_PLACED_KEY = registerKey("moss_sprouts_placed");
+    public static final ResourceKey<PlacedFeature> IVY_PLACED_KEY = registerKey("ivy_placed");
 
     public static void bootstrap(BootstrapContext<PlacedFeature> context) {
 
@@ -117,6 +119,41 @@ public class ModPlacedFeatures {
                         BlockPredicate.ONLY_IN_AIR_PREDICATE
                 )
         );
+
+        PlacementUtils.register(
+                context,
+                MOSS_SPROUTS_PLACED_KEY,
+                features.getOrThrow(ModFeatures.MOSS_SPROUTS_KEY),
+                CountPlacement.of(256),
+                InSquarePlacement.spread(),
+                PlacementUtils.RANGE_BOTTOM_TO_MAX_TERRAIN_HEIGHT,
+                EnvironmentScanPlacement.scanningFor(
+                        Direction.DOWN,
+                        BlockPredicate.allOf(
+                                BlockPredicate.ONLY_IN_AIR_PREDICATE,
+                                BlockPredicate.matchesBlocks(Direction.DOWN, Blocks.MOSS_BLOCK)
+                        ),
+                        BlockPredicate.ONLY_IN_AIR_PREDICATE,
+                        32
+                ),
+                BiomeFilter.biome()
+        );
+
+        context.register(
+                IVY_PLACED_KEY,
+                new PlacedFeature(
+                        context.lookup(Registries.FEATURE)
+                                .getOrThrow(ModFeatures.IVY_KEY), List.of
+                                (CountPlacement.of(UniformInt.of(104, 157)),
+                                HeightRangePlacement.of(UniformHeight.of
+                                        (VerticalAnchor.aboveBottom(0),
+                                         VerticalAnchor.absolute(256))),
+                                InSquarePlacement.spread(),
+                                SurfaceRelativeThresholdFilter.of
+                                        (        Heightmap.Types.OCEAN_FLOOR_WG,
+                                                Integer.MIN_VALUE,
+                                                -13))));
+
     }
 
 

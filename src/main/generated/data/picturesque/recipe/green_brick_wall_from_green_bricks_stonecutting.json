@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "picturesque:green_bricks",
-  "result": {
-    "id": "picturesque:green_brick_wall"
-  }
-}

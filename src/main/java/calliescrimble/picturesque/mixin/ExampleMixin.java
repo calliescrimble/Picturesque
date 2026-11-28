@@ -8,10 +8,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(MinecraftServer.class)
 public class ExampleMixin {
-	@Inject(at = @At("HEAD"), method = "loadLevel")
-	private void init(CallbackInfo info) {
+    @Inject(at = @At("HEAD"), method = "loadLevel")
+    private void init(CallbackInfo info) {
 
-		// Apparently the mod requires a mixin to load properly so this is here for that.
+        // Apparently the mod requires a mixin to load properly so this is here for that.
 
-	}
+    }
 }
